@@ -4,6 +4,8 @@ At least when testing via PowerDVD... the passwords supplied before a certain po
 
 Based on some testing, it seems it's possible to "fix" these passwords so that they are accepting by making the following changes `@--XZ---` -> `@Z-OZ---`. Not only will this send you to the desired location, the placed `Z` and `O` will go back to being a garbage letter, and `X` respectively when inspecting the passwords.
 
+A recommended fast password to type is `@ZZOZYYY` where --Z--YYY are 3rd and Garbage letters
+
 ## Letter Codes
 
 Based on current knowledge, it's likely that each letter in a password does **not** resolve to the index of the letter in the alphabet.
@@ -21,7 +23,7 @@ Garbage letters appear in the following positions. However, as more variables ar
 
 |1|2|3|4|5|6|7|8|
 |-|-|-|-|-|-|-|-|
-|-|G|3rd|-|-|G|G|G|
+|-|-|3rd|-|-|G|G|G|
 
 ### Theories
 
