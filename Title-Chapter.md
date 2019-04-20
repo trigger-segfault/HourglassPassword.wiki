@@ -1,3 +1,4 @@
+Title-Chapter combinations do not following the actual numbering, but are numbered by the order they appear in. There are special rules for how nested choices handle ordering which will be added later.
 
 |L|D|B|
 |--:|:--:|:--|
