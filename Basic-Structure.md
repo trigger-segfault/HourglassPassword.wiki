@@ -38,28 +38,59 @@ Just like Garbage Letters, 3rd Letters can be freely substituted with one anothe
 |Letter|Value|Notes|
 |--:|:--|:--|
 |A|||
-|B|1 XXXX|Garbage|
+|B|1 XXXX|G|
 |C||3rd|
-|D|1 XXXX|Garbage|
+|D|1 XXXX|G|
 |E|||
-|F|1 XXXX|Garbage|
+|F|1 XXXX|G|
 |G|||
 |H|||
-|I|1 XXXX|Garbage|
+|I|1 XXXX|G|
 |J|||
-|K|1 XXXX|Garbage|
+|K|1 XXXX|G|
 |L||3rd|
-|M|1 XXXX|Garbage|
+|M|1 XXXX|G|
 |N|||
 |O|||
 |P|||
-|Q|1 XXXX|Garbage|
+|Q|1 XXXX|G|
 |R||3rd|
-|S|1 XXXX|Garbage|
+|S|1 XXXX|G|
 |T|||
 |U|||
-|V|1 XXXX|Garbage|
+|V|1 XXXX|G|
 |W|||
 |X|||
-|Y|1 XXXX|Garbage|
+|Y|1 XXXX|G|
 |Z||3rd|
+
+### Normal Letter Chart
+
+|I|L|Value|
+|:-:|:-:|:-:|
+|0|A|`0 0000`|
+|1|B|`0 0001`|
+|2|C|`0 0010`|
+|3|D|`0 0011`|
+|4|E|`0 0100`|
+|5|F|`0 0101`|
+|6|G|`0 0110`|
+|7|H|`0 0111`|
+|8|I|`0 1000`|
+|9|J|`0 1001`|
+|10|K|`0 1010`|
+|11|L|`0 1011`|
+|12|M|`0 1100`|
+|13|N|`0 1101`|
+|14|O|`0 1110`|
+|15|P|`0 1111`|
+|16|Q|`1 0000`|
+|17|R|`1 0001`|
+|18|S|`1 0010`|
+|19|T|`1 0011`|
+|20|U|`1 0100`|
+|21|V|`1 0101`|
+|22|W|`1 0110`|
+|23|X|`1 0111`|
+|24|Y|`1 1000`|
+|25|Z|`1 1001`|
