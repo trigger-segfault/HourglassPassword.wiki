@@ -1,3 +1,8 @@
+## Game Opening Password Glitch
+
+At least when testing via PowerDVD... the passwords supplied before a certain point pre-OP are not accepted as valid input. They are formatted as `@--XZ---`, where `@` is a placeholder for the chapter's letter, '-' is used to denote garbage letters, and `X` and `Z` are constants.
+
+Based on some testing, it seems it's possible to "fix" these passwords so that they are accepting by making the following changes `@--XZ---` -> `@Z-OZ---`. Not only will this send you to the desired location, the placed `Z` and `O` will go back to being a garbage letter, and `X` respectively when inspecting the passwords.
 
 ## Letter Codes
 
@@ -31,6 +36,7 @@ Coined by the fact that the 3rd letter in every password is one of 4 letters lab
 
 Just like Garbage Letters, 3rd Letters can be freely substituted with one another when present.
 
+Start of game:
 
 
 ## Letters
