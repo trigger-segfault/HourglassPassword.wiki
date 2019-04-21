@@ -2,24 +2,24 @@
 
 These letters in passwords represent the following values.
 
-|#|Dec|Bin|
-|:---:|:-:|:-----|
-|**Z**|`0`|`0000`|
-|**A**|`1`|`0001`|
-|**U**|`2`|`0010`|
-|**E**|`3`|`0011`|
-|**C**|`4`|`0100`|
-|**G**|`5`|`0101`|
-|**W**|`6`|`0110`|
-|**J**|`7`|`0111`|
-|**L**|`8`|`1000`|
-|**H**|`9`|`1001`|
-|**N**|`10`|`1010`|
-|**P**|`11`|`1011`|
-|**R**|`12`|`1100`|
-|**T**|`13`|`1101`|
-|**O**|`14`|`1110`|
-|**X**|`15`|`1111`|
+|  #  |Bin   |Dec |Hex
+|:---:|:----:|:--:|:-:
+|**Z**|`0000`|`0` |`0`
+|**A**|`0001`|`1` |`1`
+|**U**|`0010`|`2` |`2`
+|**E**|`0011`|`3` |`3`
+|**C**|`0100`|`4` |`4`
+|**G**|`0101`|`5` |`5`
+|**W**|`0110`|`6` |`6`
+|**J**|`0111`|`7` |`7`
+|**L**|`1000`|`8` |`8`
+|**H**|`1001`|`9` |`9`
+|**N**|`1010`|`10`|`A`
+|**P**|`1011`|`11`|`B`
+|**R**|`1100`|`12`|`C`
+|**T**|`1101`|`13`|`D`
+|**O**|`1110`|`14`|`E`
+|**X**|`1111`|`15`|`F`
 
 ## Garbage Letters
 
@@ -27,5 +27,5 @@ These letter's have the 5th bit set (`1 XXXX`) and are completely ignored by the
 
 Garbage letters can be freely switched with one another when entering in a password. The resulting save state will always be the same. Garbage letters also change every time you look at the password. The randomization is likely seeded by the timestamp on the Root Menu when the Password Window is opened.
 
-|B|D|F|I|K|M|Q|S|V|Y|
-|-|-|-|-|-|-|-|-|-|-|
+|B|D|F|I|K|M|Q|S|V|Y
+|-|-|-|-|-|-|-|-|-|-
