@@ -13,3 +13,7 @@ A recommended fast password to type is `@ZZOZYYY` where `--Z--YYY` are 3rd Scene
 The `@Z` is relatively straight forwards: The game is passing Garbage Letters because the value is zero, but the password input screen fails to acknowledge these garbage letters and expects an valid letter here, so we directly pass zero (`Z`) and it accepts it.
 
 The `OZ` part is only a wild guess. But it's likely that when the game initializes, all 4 bits are set for the first letter leaving `1111` (`X`). The game's valid input tester does not seem to accept this, possibly because it only looks for valid flag data by comparing the result of flag operations. Whatever the reason, the first bit is always unset at the start of scene 21-6 or 21-29, which must be encountered during normal gameplay, leaving us with `1110` (`O`). This theory does not explain why `O` is changed back to `X` when loading the game.
+
+### Later Scene IDs with `-Z-`
+
+All Scene IDs **ZAZ** (21-6) / **AAZ** (21-29) that have a value of zero in the second letter will also give you Garbage Letters when looking at the password, however these **are** required to be passed as Garbage Letters to the password input to work. `Z` is not valid in this case.
