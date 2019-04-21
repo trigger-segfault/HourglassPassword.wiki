@@ -1,8 +1,19 @@
-## Title 21 (Introduction Arc)
-
 Flags are denoted by the last 5 letters in a password. `-` and `·` mean this letter is not affected.
 
 Choices and Scenes are denoted as Title-Chapter
+
+## Flags Reference
+
+**#**|Full  |**#**|1-Bit |**#**|2-Bit |**#**|3-Bit 
+:---:|:----:|:---:|:----:|:---:|:----:|:---:|:----:
+**Z**|`0000`|**A**|`0001`|**E**|`0011`|**J**|`0111`
+**X**|`1111`|**U**|`0010`|**G**|`0101`|**P**|`1011`
+|    |      |**C**|`0100`|**W**|`0110`|**T**|`1101`
+|    |      |**L**|`1000`|**H**|`1001`|**O**|`1110`
+|    |      |     |      |**N**|`1010`|     |      
+|    |      |     |      |**R**|`1100`|     |      
+
+## Title 21 (Introduction Arc)
 
 Choice|Scene|Flag|Op|Reason|Result
 :---:|:---:|:-----:|:--|:--|:--
