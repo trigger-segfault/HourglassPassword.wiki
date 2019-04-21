@@ -11,7 +11,7 @@
 |24-8 |**CJZ**|Title 24
 |25-13|**LLZ**|Title 25
 |26-20|**ZRZ**|Title 26
-|27-11|**AZA**|Title 27
+|27-11|**ABA**|Title 27
 |28-15|**AEA**|Title 28
 
 ## Character Routes
@@ -88,7 +88,9 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 
 ### Scene IDs Ending in A
 
-|**A**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
+Unlike Scene IDs ending in `Z`, all other Scene IDs use garbage letters for the second letter when zero. Garbage letters will be denoted as `B`.
+
+|**A**|**B**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**|
 |**A**|27-11|||28-15|
@@ -128,7 +130,9 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 
 ### Scene IDs Ending in U
 
-|**U**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
+Unlike Scene IDs ending in `Z`, all other Scene IDs use garbage letters for the second letter when zero. Garbage letters will be denoted as `B`.
+
+|**U**|**B**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**|
 |**A**|
