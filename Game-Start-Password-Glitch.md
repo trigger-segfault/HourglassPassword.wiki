@@ -1,4 +1,4 @@
-At least when testing via PowerDVD, the passwords supplied before Scene IDs **ZAZ** and later are not accepted as valid input. They are formatted as `@--XZ---`, where `@` is a for the Scene's 1st ID letter, '-' is used to denote randomly generated letters, and `XZ` are constant.
+At least when testing via PowerDVD, the passwords supplied before Scene IDs **ZAZ** (21-6) / **AAZ** (21-29) and later are not accepted as valid input. They are formatted as `@--XZ---`, where `@` is a for the Scene's 1st ID letter, '-' is used to denote randomly generated letters, and `XZ` are constant.
 
 It's possible to "correct" these passwords so that they are accepting by making the following changes:
 
