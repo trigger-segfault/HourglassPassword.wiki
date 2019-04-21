@@ -1,165 +1,67 @@
-## Game Opening Password Glitch
+## Structure of a Letter
 
-At least when testing via PowerDVD... the passwords supplied before a certain point pre-OP are not accepted as valid input. They are formatted as `@--XZ---`, where `@` is a placeholder for the chapter's letter, '-' is used to denote garbage letters, and `X` and `Z` are constants.
+Letters have two categories, **Valid** and **Garbage**. There are 16 Valid Letters that represent the values 0-15, and 10 Garbage Letters whose values all represent zero for letters at certain indexes in the password.
 
-Based on some testing, it seems it's possible to "fix" these passwords so that they are accepting by making the following changes `@--XZ---` -> `@Z-OZ---`. Not only will this send you to the desired location, the placed `Z` and `O` will go back to being a garbage letter, and `X` respectively when inspecting the passwords.
+### Valid Letters
 
-A recommended fast password to type is `@ZZOZYYY` where --Z--YYY are 3rd and Garbage letters
+|  #  |Bin   |Dec |Hex
+|:---:|:----:|:--:|:-:
+|**Z**|`0000`|`0` |`0`
+|**A**|`0001`|`1` |`1`
+|**U**|`0010`|`2` |`2`
+|**E**|`0011`|`3` |`3`
+|**C**|`0100`|`4` |`4`
+|**G**|`0101`|`5` |`5`
+|**W**|`0110`|`6` |`6`
+|**J**|`0111`|`7` |`7`
+|**L**|`1000`|`8` |`8`
+|**H**|`1001`|`9` |`9`
+|**N**|`1010`|`10`|`A`
+|**P**|`1011`|`11`|`B`
+|**R**|`1100`|`12`|`C`
+|**T**|`1101`|`13`|`D`
+|**O**|`1110`|`14`|`E`
+|**X**|`1111`|`15`|`F`
 
-## Letter Codes
+### Garbage Letters
 
-Based on current knowledge, it's likely that each letter in a password does **not** resolve to the index of the letter in the alphabet.
+|B|D|F|I|K|M|Q|S|V|Y
+|-|-|-|-|-|-|-|-|-|-
 
-## Garbage Letters
+These letter's have the 5th bit set (`1 XXXX`) and are completely ignored by the password input section, but are used to represent the value of zero for letters at certain indexes in the password. They can be considered uninitialized data. It is likely impossible to determine which values each of these letters actually represent.
 
-|B|D|F|I|K|M|Q|S|V|Y|
-|-|-|-|-|-|-|-|-|-|-|
+Garbage letters can be freely switched with one another when entering in a password. The resulting save state will always be the same. Garbage letters will change every time you look at the password. The randomization is likely seeded by the timestamp on the Root Menu when the Password Menu is opened.
 
-These are letters that, so far, do not seem to appear anywhere unless they are unused. When a garbage letter is present, any other garbage letter can be substituted when typing in the password. This can make life easier by reducing the amount of memorization and writing required for passwords.
+## Structure of a Password
 
-### Positions
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
+| S |S\^| S"| F | F |F\*|F\*|F\*
 
-Garbage letters appear in the following positions. However, as more variables are needed in the game, these letters are replaced with valid letters one by one.
+|     |Description
+|:---:|:----------
+|**S** |Scene ID
+|**F** |Flag Data
+|**\***|Garbage letter when zero, and valid
+|**\^**|Garbage letter when zero, but invalid
+|**"** |Last two bits are random and ignored
 
-|1|2|3|4|5|6|7|8|
-|-|-|-|-|-|-|-|-|
-|-|-|3rd|-|-|G|G|G|
+### Flag Data
 
-### Theories
+Flag Data is a set of 20 bits that the game uses to store variables that some scenes use to determine the next scene to play. Identified flags can be found in [[Flags]].
 
-A-Z can generate up to 26 different numeric values, however, out of these values, only 4 of the 5 bits have the capacity to be set to any value regardless of the other bits. When the final bit is not set, 16 different states can be represented. When the final bit *is* set, only 10 states can be represented. As such, my theory is that the 5th bit is likely a garbage bit that denotes the data has no meaning. There are exactly 10 garbage letters to help enforce this hypothesis.
+### Scene ID
 
-## 3rd Letters
+Scene IDs are a number assigned to a Title-Chapter combination. They must be located in [[Scene Directory]].
 
-|C|L|R|Z|
-|-|-|-|-|
+The value of the scene ID is structured as follows: `--33 2222 1111` where each number is the associated letter in the password, and `-` denotes the random unused bits as outlined below.
 
-Coined by the fact that the 3rd letter in every password is one of 4 letters labeled as `3rd Letters`. Unlike Garbage Letters, 3rd Letters do have used values outside of the 3rd slot in a password.
+### 3rd Scene ID Letter
 
-Just like Garbage Letters, 3rd Letters can be freely substituted with one another when present.
+The last 2 bits in the 3rd Scene ID letter are randomly generated when looking opening the Password Menu and can always be safely ignored. This letter is the end of the number and changes the least. There probably isn't a large enough number of scenes to encounter **E**.
 
-Start of game:
+Below are all valid 3rd Scene ID letters, and what their real values are. Similar to Garbage Letters, each column contains letters that can be replaced with one another and still result in the same save state.
 
-
-## Letters
-
-
-|Letter|Value|Notes|
-|--:|:--|:--|
-|A|||
-|C||3rd|
-|E|||
-|G|||
-|H|||
-|J|||
-|L||3rd|
-|N|||
-|O|||
-|P|||
-|R||3rd|
-|T|||
-|U|||
-|W|||
-|X|||
-|Z||3rd|
-
-|Letter|Value|Notes|
-|--:|:--|:--|
-|A|||
-|B|1 XXXX|G|
-|C||3rd|
-|D|1 XXXX|G|
-|E|||
-|F|1 XXXX|G|
-|G|||
-|H|||
-|I|1 XXXX|G|
-|J|||
-|K|1 XXXX|G|
-|L||3rd|
-|M|1 XXXX|G|
-|N|||
-|O|||
-|P|||
-|Q|1 XXXX|G|
-|R||3rd|
-|S|1 XXXX|G|
-|T|||
-|U|||
-|V|1 XXXX|G|
-|W|||
-|X|||
-|Y|1 XXXX|G|
-|Z||3rd|
-
-### Normal Letter Chart
-
-|I|L|Value|
-|:-:|:-:|:-:|
-|0|A|`0 0000`|
-|1|B|`0 0001`|
-|2|C|`0 0010`|
-|3|D|`0 0011`|
-|4|E|`0 0100`|
-|5|F|`0 0101`|
-|6|G|`0 0110`|
-|7|H|`0 0111`|
-|8|I|`0 1000`|
-|9|J|`0 1001`|
-|10|K|`0 1010`|
-|11|L|`0 1011`|
-|12|M|`0 1100`|
-|13|N|`0 1101`|
-|14|O|`0 1110`|
-|15|P|`0 1111`|
-|16|Q|`1 0000`|
-|17|R|`1 0001`|
-|18|S|`1 0010`|
-|19|T|`1 0011`|
-|20|U|`1 0100`|
-|21|V|`1 0101`|
-|22|W|`1 0110`|
-|23|X|`1 0111`|
-|24|Y|`1 1000`|
-|25|Z|`1 1001`|
-
-## Letter Cipher (Index 5)
-
-
-|I|L|Value|
-|:-:|:-:|:-:|
-|0|Z|`0000`|
-|1|A|`0001`|
-|2|C|`0010`|
-|3|G|`0011`|
-|4|?|`0100`|
-|5|?|`0101`|
-|6|J|`0110`|
-|7|W|`0111`|
-|8|H|`1000`|
-|9|?|`1001`|
-|10|T|`1010`|
-|15|O|`1111`|
-|3|D|`0 0011`|
-|4|E|`0 0100`|
-|5|F|`0 0101`|
-|6|G|`0 0110`|
-|7|H|`0 0111`|
-|8|I|`0 1000`|
-|9|J|`0 1001`|
-|10|K|`0 1010`|
-|11|L|`0 1011`|
-|12|M|`0 1100`|
-|13|N|`0 1101`|
-|14|O|`0 1110`|
-|15|P|`0 1111`|
-|16|Q|`1 0000`|
-|17|R|`1 0001`|
-|18|S|`1 0010`|
-|19|T|`1 0011`|
-|20|U|`1 0100`|
-|21|V|`1 0101`|
-|22|W|`1 0110`|
-|23|X|`1 0111`|
-|24|Y|`1 1000`|
-|25|Z|`1 1001`|
+|   Z   |   A   |   U   |   E   
+|:-----:|:-----:|:-----:|:-----:
+|Z C L R|A G H T|U W N O|E J P X
