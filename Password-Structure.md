@@ -58,7 +58,7 @@ The value of the scene ID is structured as follows: `--33 2222 1111` where each 
 
 ### 3rd Scene ID Letter
 
-The last 2 bits in the 3rd Scene ID letter are randomly generated when looking opening the Password Menu and can always be safely ignored. This letter is the end of the number and changes the least. There probably isn't a large enough number of scenes to encounter **E**.
+The last 2 bits in the 3rd Scene ID letter are randomly generated when opening the Password Menu and can always be safely ignored. This letter is the end of the number and changes the least. There probably isn't a large enough number of scenes to encounter **E**.
 
 Below are all valid 3rd Scene ID letters, and what their real values are. Similar to Garbage Letters, each column contains letters that can be replaced with one another and still result in the same save state.
 
