@@ -7,7 +7,7 @@ Choices and Scenes are denoted as Title-Chapter
 Choice|Scene|Flag|Op|Reason|Result
 :---:|:---:|:-----:|:--|:--|:--
 21-6 |21-30|`-A-·-`|`\|`|Find and complain|Lee Jane route
-21-7 |21-37|`-W-·-`|`\|`|Picked up Tomo's call|Tomo will complain on 7/30 (27-29/27-30)
+21-7 |21-37|`-W-·-`|`\|`|Picked up Tomo's call|Tomo will complain on 27-29 instead of 27-30
 21-8 |21-39|`-L-·-`|`\|`|Song from a television hero show|???
 21-9 |21-43|`R·-·-`<br>`-·U·-`|`&`<br>`\|`|Capture and complain|Lee Jane route
 21-12|21-53|`-·C·-`|`\|`|Join the captain's meeting|Mana route
