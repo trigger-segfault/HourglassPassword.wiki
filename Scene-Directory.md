@@ -71,7 +71,7 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 
 |**Z**|**L**|**H**|**N**|**P**|**R**|**T**|**O**|**X**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-|**Z**|
+|**Z**|||||26-20|
 |**A**|24-17|
 |**U**|24-18|
 |**E**|24-5 |
@@ -93,13 +93,13 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 |**A**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**|
-|**A**|
+|**A**|27-11|||28-15|
 |**U**|
 |**E**|
 |**C**|
 |**G**|
 |**W**|
-|**J**|
+|**J**|||||||29-16
 |**L**|
 |**H**|
 |**N**|
@@ -112,7 +112,7 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 |**A**|**L**|**H**|**N**|**P**|**R**|**T**|**O**|**X**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**||||||||32-15
-|**A**|
+|**A**||30-16|
 |**U**|
 |**E**|
 |**C**|
