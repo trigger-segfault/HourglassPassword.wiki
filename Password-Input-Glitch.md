@@ -16,4 +16,4 @@ The `OZ` part is only a wild guess. But it's likely that when the game initializ
 
 ### Later Scene IDs with 2nd Letter of Zero
 
-All Scene IDs **ZAZ** (21-6) / **AAZ** (21-29) that have a value of zero in the second letter will also give you Garbage Letters when looking at the password, however these **are** required to be passed as Garbage Letters to the password input to work. `Z` is not valid in this case.
+All Scene IDs after **ZAZ** (21-6) / **AAZ** (21-29) that have a value of zero in the second letter will also give you Garbage Letters when looking at the password, however these **are** required to be passed as Garbage Letters to the password input to work. `Z` is not valid in this case.
