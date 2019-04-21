@@ -2,49 +2,47 @@
 
 ### Common Route
 
-|Scene|Code   |Description
+|Scene|ID     |Description
 |:---:|:-----:|:----------
-|21-18|**AZZ**|Title 21 Start (Common Route Start)
+|21-18|**AZZ**|Title 21
 |21-33|**GAZ**|Scene Before Anime OP
-|22-8 |**ECZ**|Title 22 Start
-|23-9 |**XGZ**|Title 23 Start
-|24-8 |**CJZ**|Title 24 Start
-|25-13|**LLZ**|Title 25 Start
-|26-20|**ZRZ**|Title 26 Start
-|27-11|**AZA**|Title 27 Start
-|28-15|**AEA**|Title 28 Start (Common Route End)
-
-### Bad Ends
-
-|Scene|Code   |Description
-|:---:|:-----:|:----------
-|26-27|****|Bad End Story #1 Start
-|26-56|****|Bad End Story #2 Start
-|33-15|****|Bad End Story #3 Start
-|29-38|****|Bad End Story #4 Start
-|29-48|****|Bad End Story #5 Start
-|30-39|****|Bad End Story #6 Start
-|30-47|****|Bad End Story #7 Start
+|22-8 |**ECZ**|Title 22
+|23-9 |**XGZ**|Title 23
+|24-8 |**CJZ**|Title 24
+|25-13|**LLZ**|Title 25
+|26-20|**ZRZ**|Title 26
+|27-11|**AZA**|Title 27
+|28-15|**AEA**|Title 28
 
 ## Character Routes
 
-|Scene|Code   |Description
+|Scene|ID     |Description
 |:---:|:-----:|:----------
-|33-15|**LAU**|Lee Jane Route Start
-|29-16|**JWA**|Kaho Route Start
-|30-16|**AHA**|Ai Route Start
-|??-??|****|Mana Route Start
-|32-15|**ZXA**|Tomomi Route Start
+|29-16|**JWA**|Kaho Route
+|30-16|**AHA**|Ai Route
+|32-15|**ZXA**|Tomomi Route
+|33-15|**LAU**|Lee Jane Route
+|??-??|****|Mana Route
 
-## Legend
+### Bad Ends with Story
+
+|Scene|ID     |Description
+|:---:|:-----:|:----------
+|26-27|****|Bad End Story #1
+|26-56|****|Bad End Story #2
+|33-15|****|Bad End Story #3
+|29-38|****|Bad End Story #4
+|29-48|****|Bad End Story #5
+|30-39|****|Bad End Story #6
+|30-47|****|Bad End Story #7
+
+## All Scenes
 
 The labels below are the order of appearance for each letter at the beginning of a password, as well as how scenes are identified outside of the game.
 
 |**3rd**|**2nd**
 |:-----:|:-----:
 |**1st**|Title-Chapter
-
-## All Scenes
 
 Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the displayed Scene ID. They are likely never encountered in-game, but are accepted as valid input.
 
