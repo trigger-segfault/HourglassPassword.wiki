@@ -17,6 +17,7 @@ Choices and Scenes are denoted as Title-Chapter
 
 Choice|Scene|Flag|Op|Reason|Result
 :---:|:---:|:-----:|:--|:--|:--
+| -  |21-18|`OZ---`|`=`|Initial values|-
 21-6 |21-30|`-A-·-`|`\|`|Find and complain|Lee Jane route
 21-7 |21-37|`-W-·-`|`\|`|Picked up Tomo's call|Tomo will complain on 27-29 instead of 27-30
 21-8 |21-39|`-L-·-`|`\|`|Song from a television hero show|???
