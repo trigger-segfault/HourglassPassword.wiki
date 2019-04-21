@@ -11,7 +11,7 @@
 |24-8 |**CJZ**|Title 24 Start
 |25-13|**LLZ**|Title 25 Start
 |26-20|**ZRZ**|Title 26 Start
-|27-11|**AVA**|Title 27 Start
+|27-11|**AZA**|Title 27 Start
 |28-15|**AEA**|Title 28 Start (Common Route End)
 
 ### Bad Ends
