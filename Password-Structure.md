@@ -28,27 +28,49 @@ Letters have two categories, **Valid** and **Garbage**. There are 16 Valid Lette
 |B|D|F|I|K|M|Q|S|V|Y
 |-|-|-|-|-|-|-|-|-|-
 
-These letter's have the 5th bit set (`1 XXXX`) and are completely ignored by the password input section, but are used to represent the value of zero for letters at certain indexes in the password. They can be considered uninitialized data. It is likely impossible to determine which values each of these letters actually represent.
+These letters are a form of encryption to keep the password harder to crack, all while making use of the remainder of the alphabet. Garbage letters are used to represent the value of **Z** (zero) for letters at certain indexes in the password.
 
-Garbage letters can be freely switched with one another when entering in a password. The resulting save state will always be the same. Garbage letters will change every time you look at the password. The randomization is likely seeded by the timestamp on the Root Menu when the Password Menu is opened.
+Garbage letters can be freely switched with one another when entered into a password. The resulting save state will always be the same. Garbage letters will randomize every time you look at the password. The randomization is likely seeded by the timestamp on the Root Menu when the Password Menu is opened.
 
 ## Structure of a Password
 
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
-| S |S\^| S"| F | F |F\*|F\*|F\*
+| S |S<sup>G</sup>|S<sup>R</sup>| C | F |F<sup>G</sup>|F<sup>G</sup>|F<sup>G</sup>
 
-|     |Description
-|:---:|:----------
-|**S** |Scene ID
-|**F** |Flag Data
-|**\***|Garbage letter when zero, and valid
-|**\^**|Garbage letter when zero, but invalid
-|**"** |Last two bits are random and ignored
+|                 |Description
+|:---------------:|:----------
+|**S**            |Scene ID
+|**F**            |Flag Data
+|**C**            |Garbage Checksum
+|**<sup>G</sup>** |Garbage letter when zero
+|**<sup>R</sup>** |Last two bits are random and ignored
+
+### Garbage Checksum
+
+The garbage checksum is a single letter that is used to validate passwords by checking which letters are currently garbage letters. Each bit in the letter corresponds to a letter in the password that is a garbage letter when zero
+
+|Bit       |3|2|1|0
+|---------:|-|-|-|-
+|**Letter**|F<sup>8</sup>|F<sup>7</sup>|F<sup>6</sup>|S<sup>2</sup>
+
+The password below has the first two as garbage letters, and the last two as valid letters. As such, the garbage checksum is **E** (`0011`), the first two bits are set while the last two bits are unset.
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:
+|L|K<sup>G</sup>|A|E<sup>C</sup>|Z|Y<sup>G</sup>|G<sup><del>G</del></sup>|U<sup><del>G</del></sup>
+
+The garbage checksum is the **only** part of the password that actually enforces if a letter needs to be represented with garbage letters. As such, user-created passwords can be greatly simplified by eliminating garbage letters altogether with the use of **Z** (`0000`) for the garbage checksum.
+
+#### Invalid X
+
+A bug in the game causes **X** to be an invalid garbage checksum even when all four letters are garbage letters. The only solution to get the game to accept your password input, is to change at least one of these letters to **Z** and then change the garage checksum to reflect that. An easy method is to replace the **S<sup>2</sup>** letter with **Z** and change the garbage checksum to **O** (`1110`).
+
+See [[Password Input Glitch]] for more information on this issue.
 
 ### Flag Data
 
-Flag Data is a set of 20 bits that the game uses to store variables that some scenes use to determine the next scene to play. Identified flags can be found in [[Flags]].
+Flag Data is a set of 16 bits that the game uses to store variables used by scenes to determine the next scene to play. Identified flags can be found in [[Flags]].
 
 ### Scene ID
 
@@ -56,12 +78,14 @@ Scene IDs are a number assigned to a Title-Chapter combination. They must be loc
 
 The value of the scene ID is structured as follows: `--33 2222 1111` where each number is the associated letter in the password, and `-` denotes the random unused bits as outlined below.
 
-### 3rd Scene ID Letter
+#### 3rd Scene ID Letter
 
-The last 2 bits in the 3rd Scene ID letter are randomly generated when opening the Password Menu and can always be safely ignored. This letter is the end of the number and changes the least. There probably isn't a large enough number of scenes to encounter **E**.
+The last 2 bits in **S<sup>3</sup>** are randomly generated when opening the Password Menu and can always be safely ignored. This letter is the highest part of the number and changes the least.
 
-Below are all valid 3rd Scene ID letters, and what their real values are. Similar to Garbage Letters, each column contains letters that can be replaced with one another and still result in the same save state.
+Below are all valid **S<sup>3</sup>** letters, and what their real values are. Similar to Garbage Letters, each column contains letters that can be replaced with one another and still result in the same save state.
 
-|   Z   |   A   |   U   |   E   
-|:-----:|:-----:|:-----:|:-----:
-|Z C L R|A G H T|U W N O|E J P X
+| Z (0) | A (1) | U (2) |<del> E (3) </del>   
+|:-----:|:-----:|:-----:|:----------------:
+|Z C L R|A G H T|U W N O|<del>E J P X</del>
+
+There are not enough Scene IDs for **E** to ever be reached, thus it is never accepted as valid input, nor should it ever appear in the password at **S<sup>3</sup>**.
