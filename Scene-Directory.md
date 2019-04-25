@@ -1,43 +1,3 @@
-## Scenes of Interest
-
-### Common Route
-
-|Scene|ID     |Description
-|:---:|:-----:|:----------
-|21-18|**AZZ**|Title 21
-|21-33|**GAZ**|Scene Before Anime OP
-|22-8 |**ECZ**|Title 22
-|23-9 |**XGZ**|Title 23
-|24-8 |**CJZ**|Title 24
-|25-13|**LLZ**|Title 25
-|26-20|**ZRZ**|Title 26
-|27-11|**ABA**|Title 27
-|28-15|**AEA**|Title 28
-
-## Character Routes
-
-|Scene|ID     |Description
-|:---:|:-----:|:----------
-|29-16|**JWA**|Kaho Route
-|30-16|**AHA**|Ai Route
-|31-18|****|Mana Route
-|32-15|**ZXA**|Tomomi Route
-|33-15|**LAU**|Lee Jane Route
-
-### Bad Ends with Story
-
-|Scene|ID     |Description
-|:---:|:-----:|:----------
-|26-27|****|Bad End Story #1
-|26-56|****|Bad End Story #2
-|33-15|****|Bad End Story #3
-|29-38|****|Bad End Story #4
-|29-48|****|Bad End Story #5
-|30-39|****|Bad End Story #6
-|30-47|****|Bad End Story #7
-
-## All Scenes
-
 The labels below are the order of appearance for each letter at the beginning of a password, as well as how scenes are identified outside of the game.
 
 |**3rd**|**2nd**
@@ -75,10 +35,10 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 |**A**|24-17|     |     |     |26-2 |     |     |26-57
 |**U**|24-18|     |     |     |     |26-33|     |
 |**E**|24-5 |     |     |     |26-22|     |     |26-59
-|**C**|     |25-22|     |     |26-3 |     |     |26-61
+|**C**|24-19|25-22|     |     |26-3 |     |     |26-61
 |**G**|24-20|25-24|     |     |     |26-35|26-48|26-11
-|**W**|     |25-5 |     |25-10|26-24|26-36|     |26-26
-|**J**|     |     |     |     |26-4 |26-38|     |
+|**W**|24-21|25-5 |     |25-10|26-24|26-36|     |26-26
+|**J**|24-23|     |     |     |26-4 |26-38|     |
 |**L**|25-13|     |     |     |     |26-7 |26-50|26-64
 |**H**|25-2 |     |     |25-53|26-26|     |     |26-12
 |**N**|     |     |25-42|25-54|     |26-40|     |26-65
@@ -90,9 +50,7 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 
 ### Scene IDs Ending in A
 
-Unlike Scene IDs ending in `Z`, all other Scene IDs use garbage letters for the second letter when zero. Garbage letters will be denoted as `B`.
-
-|**A**|**B**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
+|**A**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**|26-70|27-22|27-7 |27-48|     |     |28-10|
 |**A**|27-11|     |     |28-15|28-11 **CONFIRM**|     |     |
@@ -132,9 +90,7 @@ Unlike Scene IDs ending in `Z`, all other Scene IDs use garbage letters for the 
 
 ### Scene IDs Ending in U
 
-Unlike Scene IDs ending in `Z`, all other Scene IDs use garbage letters for the second letter when zero. Garbage letters will be denoted as `B`.
-
-|**U**|**B**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
+|**U**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**|     |     |     |     |     |     |     |
 |**A**|     |     |     |     |     |     |     |
