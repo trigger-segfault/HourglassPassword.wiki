@@ -84,7 +84,7 @@ The last 2 bits in **S<sup>3</sup>** are randomly generated when opening the Pas
 
 Below are all valid **S<sup>3</sup>** letters, and what their real values are. Similar to Garbage Letters, each column contains letters that can be replaced with one another and still result in the same save state.
 
-| Z (0) | A (1) | U (2) |<del> E (3) </del>   
+|   Z   |   A   |   U   |<del>   E   </del>   
 |:-----:|:-----:|:-----:|:----------------:
 |Z C L R|A G H T|U W N O|<del>E J P X</del>
 
