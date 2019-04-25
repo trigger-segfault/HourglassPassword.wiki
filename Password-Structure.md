@@ -28,7 +28,7 @@ Letters have two categories, **Valid** and **Garbage**. There are 16 Valid Lette
 |B|D|F|I|K|M|Q|S|V|Y
 |-|-|-|-|-|-|-|-|-|-
 
-These letters are a form of encryption to keep the password harder to crack, all while making use of the remainder of the alphabet. Garbage letters are used to represent the value of **Z** (zero) for letters at certain indexes in the password.
+These letters are a form of encryption to make the password structure harder to crack, all while making use of the remainder of the alphabet. Garbage letters are used to represent the value of **Z** (zero) for letters at certain indexes in the password.
 
 Garbage letters can be freely switched with one another when entered into a password. The resulting save state will always be the same. Garbage letters will randomize every time you look at the password. The randomization is likely seeded by the timestamp on the Root Menu when the Password Menu is opened.
 
