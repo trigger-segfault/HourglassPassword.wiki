@@ -15,15 +15,15 @@ Choices and Scenes are denoted as Title-Chapter
 
 ## Title 21 (Introduction Arc)
 
-Choice|Scene|Flag Op |Reason|Result
-:---:|:---:|:-------:|:-----|:-----
-| -  |21-18|`=  ZZZZ`|Initial values|-
-21-6 |21-30|`\| A-·-`|Find and complain|Lee Jane route
-21-7 |21-37|`\| W-·-`|Picked up Tomo's call|Tomo will complain on 27-29 instead of 27-30
-21-8 |21-39|`\| L-·-`|Song from a television hero show|???
-21-9 |21-43|`\| ·U·-`|Capture and complain|Lee Jane route
-21-12|21-53|`\| ·C·-`|Join the captain's meeting|Mana route
-21-12|21-54|`\| C-·-`|Make Takeshi go and head over to Tomomi's|Tomo route
-21-13|21-57|`\| ·L·-`|Seriously ask for her help|Tomo route
-21-14|21-60|`\| ·-A-`|Prefer older person|Tomo route
-21-15|21-65|`\| ·-U-`|To save Tomomi|Tomo route
+Choice|Scene|Op|Flag|Reason|Result
+:---:|:---:|:--:|:----:|:-----|:-----
+| -  |21-18|`= `|`ZZZZ`|Initial values|-
+21-6 |21-30|`\|`|`A-·-`|Find and complain|Lee Jane route
+21-7 |21-37|`\|`|`W-·-`|Picked up Tomo's call|Tomo will complain on 27-29 instead of 27-30
+21-8 |21-39|`\|`|`L-·-`|Song from a television hero show|???
+21-9 |21-43|`\|`|`·U·-`|Capture and complain|Lee Jane route
+21-12|21-53|`\|`|`·C·-`|Join the captain's meeting|Mana route
+21-12|21-54|`\|`|`C-·-`|Make Takeshi go and head over to Tomomi's|Tomo route
+21-13|21-57|`\|`|`·L·-`|Seriously ask for her help|Tomo route
+21-14|21-60|`\|`|`·-A-`|Prefer older person|Tomo route
+21-15|21-65|`\|`|`·-U-`|To save Tomomi|Tomo route
