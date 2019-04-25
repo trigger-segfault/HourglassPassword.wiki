@@ -1,10 +1,11 @@
-Branching scenes are Scene IDs that do not send you to one specific Title-Chapter scene, but instead, choose which scene to send you to using flag logic. These Scene IDs are marked as **A/\\** in the [[Scene Directory]]. Branching Scene IDs almost always appear just before the list of available scenes that you can jump to.
+Branching scenes are Scene IDs that do not send you to one specific Title-Chapter scene, but instead, choose which scene to send you to using flag conditional logic. These Scene IDs are marked as **A/\\** in the [[Scene Directory]]. Branching Scene IDs almost always appear just before the list of available scenes that you can jump to.
 
 |Branch       |Jumps      |Conditions
 |:-----------:|:----------|:---------
-|**A/\ , ZZZ**|21-18 , AZZ|*always*
-|**B/\ , AEZ**|21-18 , AZZ|*always*
-|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|Not Tomo Route<br>Tomo Route
+|**A/\ , ZZZ**|21-18 , AZZ|*always(?)*
+|**B/\ , AEZ**|21-18 , AZZ|*always(?)*
+|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|Tomo Route<br>Not Tomo Route
 |**D/\ , RCZ**|22-15 , TCZ<br>22-16 , OCZ|Mana Route<br>Not Mana Route
-|**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`& ----U == ----U`<br>`& ----W == ----C`<br>`& ----W == ----Z`
-|**F/\ , JWZ**|23-14 , LWZ<br>23-15 , HQZ|`& ---C- == ---Z-`<br>`& ---C- == ---C-`
+|**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`& ---U == ---U`<br>`& ---W == ---C`<br>`& ---W == ---Z`
+|**F/\ , JWZ**|23-14 , LWZ<br>23-15 , HQZ|`& --C- == --Z-`<br>`& --C- == --C-`
+|**G/\ , OJZ**|24-15 , XJZ<br>24-16 , ZLZ|`& --C- == --Z-`<br>`& --C- == --C-`
