@@ -1,17 +1,31 @@
-Welcome to the Hourglass of Summer Password Generator & Documentation wiki!
+# Hourglass of Summer: Password Documentation Wiki
 
 <p align="center"><img alt="Hourglass of Summer Art" src="https://i.imgur.com/jFp2CiT.png"></p>
 
-### Password Information
+## Password Documentation
+
+Details about how a password is structured and how the game handles them.
 
 * **[[Password Structure]]**
 * **[[Password Input Glitch]]**
 
-### Game Flags
+#### Game Flags
+
+Flags used by the game to keep track of the choices you've made, and applying them to a password.
 
 * **[[Flags]]**
 
-### Game Scenes
+#### Game Scenes
+
+Accessing different parts of the story, and applying them to a password.
 
 * **[[Scene Directory]]**
+* **[[Scenes of Interest]]**
 * **[[Branching Scenes]]**
+
+## Helpful Links
+
+* **[Hourglass of Summer Walkthrough](https://gamefaqs.gamespot.com/dvd/924699-hourglass-of-summer/faqs/35923)** (Including Title-Chapters and passwords)
+* **[Hourglass of Summer Walkthrough](https://gamefaqs.gamespot.com/dvd/924699-hourglass-of-summer/faqs/33097)** (No documentation other than true route choices and EXTRA Passwords)
+* **[How to play Hourglass of Summer on PC](http://beliar-cos.blogspot.com/2013/08/a-guide-how-to-play-hourglass-of-summer.html?zx=8685a0b73eca70e)**
+* **[Download for latest PowerDVD](https://www.cyberlink.com/downloads/trials/powerdvd-ultra/download_en_US.html)** (Frustratingly the only software that can run the game out of the box)
