@@ -8,6 +8,7 @@ Details about how a password is structured and how the game handles them.
 
 * **[[Password Structure]]**
 * **[[Password Input Glitch]]**
+* **[[EXTRA Passwords]]**
 
 #### Game Flags
 
