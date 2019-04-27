@@ -2,7 +2,7 @@
 
 <p align="center"><img alt="Hourglass of Summer Art" src="https://i.imgur.com/jFp2CiT.png"></p>
 
-*Pages with ⚠️ contain some spoilers*
+<sup>⌛</sup> *Pages with* ⚠️ *contain some spoilers* <sup>⌛</sup><!--⚠️-->
 
 ## Password Documentation
 
