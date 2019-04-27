@@ -4,12 +4,12 @@
 * **[[Helpful Links|Home#helpful-links]]**
 * **Passwords**
   * [[Password Structure]]
-  * [[Password Input Glitch]]
-  * [[Extra Passwords]] <sup>Low Sp</sup>
+  * [[Password Input Glitch]] <sup>H. Sp</sup>
+  * [[Extra Passwords]] <sup>L. Sp</sup>
 * **Flags**
-  * [[Flags]] <sup>High Sp</sup>
+  * [[Flags]] <sup>H. Sp</sup>
 * **Scenes**
   * [[Scene Directory]]
-  * [[Scenes of Interest]] <sup>Low Sp</sup>
+  * [[Scenes of Interest]] <sup>L. Sp</sup>
   * [[Combined Scenes]]
   * [[Branching Scenes]]
