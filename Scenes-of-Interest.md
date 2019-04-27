@@ -23,7 +23,7 @@
 |31-18|**NPA**|Mana Route
 |31-64|**XOA**|Mana Afterstory
 |32-15|**ZXA**|Tomomi Route
-|32-??|**???**|Tomomi Afterstory
+|32-??|**WAU**|Tomomi Afterstory
 |33-15|**LAU**|Lee Jane Route
 |33-??|**???**|Lee Jane Afterstory
 
