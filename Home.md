@@ -2,9 +2,9 @@
 
 <p align="center"><img alt="Hourglass of Summer Art" src="https://i.imgur.com/jFp2CiT.png"></p>
 
-## Password Documentation
+*Pages with ⚠️ contain some spoilers*
 
-Pages marked with <sup>⚠️</sup> contain some level of spoilers.
+## Password Documentation
 
 Details about how a game state password is structured and how the game handles them. Also includes EXTRA Passwords used to access galleries.
 
