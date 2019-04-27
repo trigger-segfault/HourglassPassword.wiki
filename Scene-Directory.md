@@ -6,7 +6,9 @@ The labels below are the order of appearance for each letter at the beginning of
 
 Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the displayed Scene ID. They are likely never encountered in-game, but are accepted as valid input.
 
-**A/\\** Identifies a branching Scene ID. This Scene ID will automatically jump to another scene ID, based on your input flags. This is likely used internally during gameplay to handle flag conditions.
+**A/\\** Identifies a branching Scene ID. This Scene ID will automatically jump to another Scene ID, based on your input flags. This is likely used internally during gameplay to handle flag conditions.
+
+If you notice that a Title-Chapter is skipped and not present in the list, it's likely because an earlier Title-Chapter contains this Chapter two. When this happens, both Title-Chapters share the same Scene ID. So far up to 3 Chapters have been observed in a single Scene ID. **TODO:** List all of these Scenes.
 
 ### Scene IDs Ending in Z
 
