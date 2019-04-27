@@ -20,13 +20,13 @@ Choices and Scenes are denoted as Title-Chapter
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
 |21-18 , ZZZ|`=  ZZZZ`|Clear All Flags
-|21-30 , UAZ|`\| A---`|Lee Jane route
+|21-30 , UAZ|`\| A---`|Lee Jane Route
 |21-37 , HAZ|`\| W---`|Tomomi will complain about call on 27-29 instead of 27-30
 |21-39 , RAZ|`\| L---`|Song from a television hero show ???
 |21-40 , TAZ|`\| -A--`|A pop song ???
 |21-41 , OAZ|`&  JO--`|From a movie ???
-|21-43 , AUZ|`\| -U--`|Lee Jane route
-|21-53 , OUZ|`\| -C--`|Mana route
+|21-43 , AUZ|`\| -U--`|Lee Jane Route
+|21-53 , OUZ|`\| -C--`|Mana Route
 |21-54 , XUZ|`\| C---`|Tomomi Route, Summer practice canceled
 |21-57 , CEZ|`\| -L--`|Tomomi Route
 |21-60 , LEZ|`\| --A-`|Tomomi Route
@@ -36,9 +36,35 @@ Choices and Scenes are denoted as Title-Chapter
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
-|22-2  , CCZ|`&  PJRA`|Clear Tomo & Ai Reward Flags
+|22-2  , CCZ|`&  PJRA`|Clear Tomo & Upcoming Flags
 |22-11 , LCZ|`\| ---U`|Ai Reward: Dinner
 |22-12 , HCZ|`\| ---C`|Ai Reward: Clean Room
+|22-5  , JGZ|`&  --T-`|Clear Upcoming Flag
+|22-27 , TGZ|`\| --U-`|Mana Route
+
+## Title 23: Date with Kaho
+
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+|23-14 , LWZ|`\| --C-`|Kaho Date Redo
+|23-5  , PWZ|`&  --EO`|Clear Redo and Upcoming Flags
+|23-18 , TWZ|`\| --L-`|Kaho Food: Spaghetti
+|23-22 , UJZ|`\| ---A`|Add Love Letter Choice
+
+## Title 24: Kaho Confession
+
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+|24-11 , NJZ|`\| -L--`|Ask Ai for Love Letter Help ???
+|24-15 , XJZ|`\| --C-`|Kaho Confession Redo
+|24-5  , ELZ|`&  P--O`|Clear Love Letter and Upcoming Flags
+|24-19 , CLZ|`\| C---`|Suggested Mature Play
+
+## Title 25: Lee Jane, Ai, and Mana
+
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+|25-13 , LLZ|`&  --P-`|Clear Redo Flag
 
 # Heroine Routes
 
@@ -46,9 +72,9 @@ Choices and Scenes are denoted as Title-Chapter
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
-|31-2  , RPA|`&  -T--`|Clear Flag
+|31-2  , RPA|`&  -T--`|Clear Upcoming Flag
 |31-22 , TPA|`\| -U--`|Mana Good End
-|31-6  , ATA|`&  -P--`|Clear Flag
+|31-6  , ATA|`&  -P--`|Clear Upcoming Flag
 |31-41 , ETA|`\| -C--`|Mana Good End
 
 ## Title 32: Tomomi Route
