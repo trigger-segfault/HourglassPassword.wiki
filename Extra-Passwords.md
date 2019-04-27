@@ -9,4 +9,4 @@ The password for the Music Gallery is unlocked after the credits for any bad end
 |CG Gallery: Ai      |`ILOVEYOU`|44-1
 |CG Gallery: Mana    |`DAYIMAOU`|45-1
 |CG Gallery: Tomomi  |`TOMOTOMO`|46-1
-|CG Gallery: Lee Jane|`CHIRIRIN`|??-1
+|CG Gallery: Lee Jane|`CHIRIRIN`|47-1
