@@ -11,4 +11,5 @@
 * **Scenes**
   * [[Scene Directory]]
   * [[Scenes of Interest]]
+  * [[Combined Scenes]]
   * [[Branching Scenes]]
