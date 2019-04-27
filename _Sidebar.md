@@ -1,7 +1,5 @@
 ### Table of Contents
 
-<sup>⚠️ pages contain some spoilers</sup>
-
 * **[[Home]]**
 * **[[Helpful Links|Home#helpful-links]]**
 * **Passwords**
@@ -15,3 +13,5 @@
   * [[Scenes of Interest]] <sup>⚠️</sup>
   * [[Combined Scenes]]
   * [[Branching Scenes]]
+
+<sup>⚠️ pages contain some spoilers</sup>
