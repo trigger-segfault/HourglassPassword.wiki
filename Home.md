@@ -28,5 +28,5 @@ Accessing different parts of the story, and applying them to a password.
 
 * **[Hourglass of Summer Walkthrough](https://gamefaqs.gamespot.com/dvd/924699-hourglass-of-summer/faqs/35923)** (Including Title-Chapters and passwords)
 * **[Hourglass of Summer Walkthrough](https://gamefaqs.gamespot.com/dvd/924699-hourglass-of-summer/faqs/33097)** (No documentation other than true route choices and Extra Passwords)
-* **[How to play Hourglass of Summer on PC](http://beliar-cos.blogspot.com/2013/08/a-guide-how-to-play-hourglass-of-summer.html)** <sup>([[Wiki Backup|beliar's Guide]])</sup>
+* **[How to play Hourglass of Summer on PC](http://beliar-cos.blogspot.com/2013/08/a-guide-how-to-play-hourglass-of-summer.html)** <sup>([[Wiki Backup|beliar's Guide]])</sup> (No longer works, but is good for reference)
 * **[Latest PowerDVD Download](https://www.cyberlink.com/downloads/trials/powerdvd-ultra/download_en_US.html)** (Frustratingly the only software that can run the game out of the box)
