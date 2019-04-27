@@ -15,7 +15,7 @@ Choices and Scenes are denoted as Title-Chapter
 
 # Common Route
 
-## Title 21: Introduction Arc
+## Title 21: Introduction
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
@@ -32,7 +32,7 @@ Choices and Scenes are denoted as Title-Chapter
 |21-60 , LEZ|`\| --A-`|Tomomi Route
 |21-65 , OEZ|`\| --U-`|Tomomi Route
 
-## Title 22
+## Title 22: Meeting Mana
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
@@ -42,7 +42,7 @@ Choices and Scenes are denoted as Title-Chapter
 
 # Heroine Routes
 
-## Title 31: Mana Arc
+## Title 31: Mana Route
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
@@ -51,7 +51,7 @@ Choices and Scenes are denoted as Title-Chapter
 |31-6  , ATA|`&  -P--`|Clear Flag
 |31-41 , ETA|`\| -C--`|Mana Good End
 
-## Title 32: Tomomi Arc
+## Title 32: Tomomi Route
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
