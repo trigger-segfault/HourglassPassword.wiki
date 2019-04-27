@@ -40,5 +40,5 @@
 |30-39|**ONA**|Bad End: Ai #1
 |30-47|**JPA**|Bad End: Ai #2
 |31-51|**ZOA**|Bad End: Mana
-|32-51|**JAU**|Bad End: Tomo
+|32-42|**XZU**|Bad End: Tomo
 |33-15|**???**|Bad End: Lee Jane
