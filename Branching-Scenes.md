@@ -4,9 +4,9 @@ Branching scenes are Scene IDs that do not send you to one specific Title-Chapte
 
 ### X Developer Cheat
 
-Whenever you reach a Branching Scene, there are two ways to get the positive outcome. A) By having the necessary flags, or be, having the last letter in your password **F<sup>8</sup>** as **X**. If you have the last letter as **X**, then the positive outcome is guaranteed, no matter what the rest of your flags may be.
+Whenever you reach a Branching Scene, there are two ways to get the positive outcome. A) By having the necessary flags, or be, having the last letter in your password **F<sup>8</sup>** as **X**. If you have the last letter as **X**, then the positive outcome is guaranteed, no matter what the rest of your flags may be. The positive outcome for each branch has been labeled with an **X** in the **X** column.
 
-The positive outcome for each branch has been labeled with an **X** in the **X** column.
+**Example:** The password `XTAZZZZX` will give you the the outcome **31-53 (UOA)** in the branch **Ma/\ (XTA)**, even though the flag conditions are not met.
 
 ## Conditions
 
