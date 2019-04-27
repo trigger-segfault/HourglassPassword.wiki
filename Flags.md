@@ -34,6 +34,12 @@ Choices and Scenes are denoted as Title-Chapter
 
 ## Title 22
 
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+|22-2  , CCZ|`&  PJRA`|Clear Tomo & Ai Reward Flags
+|22-11 , LCZ|`\| ---U`|Ai Reward: Dinner
+|22-12 , HCZ|`\| ---C`|Ai Reward: Clean Room
+
 # Heroine Routes
 
 ## Title 31: Mana Arc
