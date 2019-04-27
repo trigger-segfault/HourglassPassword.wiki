@@ -14,4 +14,4 @@
   * [[Combined Scenes]]
   * [[Branching Scenes]]
 
-<sup>⚠️ pages contain some spoilers</sup>
+<sup>*Pages with ⚠️ contain some spoilers*</sup>
