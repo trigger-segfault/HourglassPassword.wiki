@@ -11,5 +11,6 @@ Branching scenes are Scene IDs that do not send you to one specific Title-Chapte
 |**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`& ---U == ---U`<br>`& ---W == ---C`<br>`& ---W == ---Z`
 |**F/\ , JWZ**|23-14 , LWZ<br>23-15 , HQZ|`& --C- == --Z-`<br>`& --C- == --C-`
 |**G/\ , OJZ**|24-15 , XJZ<br>24-16 , ZLZ|`& --C- == --Z-`<br>`& --C- == --C-`
+|**H/\ , AHZ**|25-20 , UHZ<br>25-21 , EHZ|`& AU-- != AU--`<br>`& AU-- == AU--`
 |**Ma/\ , XTA**|31-51 , ZOA<br>31-53 , UOA|`& -W-- != -W--`<br>`& -W-- == -W--`
 |**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`& ---X != ---X`
