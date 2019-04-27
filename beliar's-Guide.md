@@ -2,7 +2,7 @@
 
 **Author:** beliar **|** **Date:** 2013-08-13 00:49 **|** **Labels:** Guide, Hourglass of Summer
 
-*This page's existence is solely to ensure that [this blog post]() remains accessible even if the blog, or Blogspot itself goes away forever. Web Archive would be used instead if it was able to circumvent Blogspot's age confirmation that isn't even necessary for this post.*
+*This page's existence is solely to ensure that [this blog post](http://beliar-cos.blogspot.com/2013/08/a-guide-how-to-play-hourglass-of-summer.html) remains accessible even if the blog, or Blogspot itself goes away forever. Web Archive would be used instead if it was able to circumvent Blogspot's age confirmation that isn't even necessary for this post.*
 
 ***
 
