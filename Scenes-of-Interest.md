@@ -12,26 +12,33 @@
 |27-11|**ABA**|Title 27
 |28-15|**AEA**|Title 28
 
-## Character Routes
+## Heroine Routes
 
 |Scene|ID     |Description
 |:---:|:-----:|:----------
 |29-16|**JWA**|Kaho Route
+|29-??|**???**|Kaho Afterstory
 |30-16|**AHA**|Ai Route
+|30-??|**???**|Ai Afterstory
 |31-18|**NPA**|Mana Route
+|31-64|**XOA**|Mana Afterstory
 |32-15|**ZXA**|Tomomi Route
+|32-??|**???**|Tomomi Afterstory
 |33-15|**LAU**|Lee Jane Route
+|33-??|**???**|Lee Jane Afterstory
 
-## Bad Ends with Story
+## Bad Ends
 
 |Scene|ID     |Description
 |:---:|:-----:|:----------
-|26-27|**???**|Bad End: Common #1
-|26-56|**???**|Bad End: Common #2
+|23-15|**HQZ**|Bad End: Common #1
+|24-16|**ZLZ**|Bad End: Common #2
+|26-27|**???**|Bad End: Common #3
+|26-56|**???**|Bad End: Common #4
 |29-38|**???**|Bad End: Kaho #1
 |29-48|**???**|Bad End: Kaho #1
 |30-39|**ONA**|Bad End: Ai #1
 |30-47|**JPA**|Bad End: Ai #2
-|31-??|**???**|Bad End: Mana
+|31-51|**ZOA**|Bad End: Mana
 |32-51|**JAU**|Bad End: Tomo
 |33-15|**???**|Bad End: Lee Jane
