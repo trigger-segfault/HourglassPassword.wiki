@@ -23,9 +23,9 @@
 |31-18|**NPA**|Mana Route
 |31-64|**XOA**|Mana Afterstory
 |32-15|**ZXA**|Tomomi Route
-|32-??|**WAU**|Tomomi Afterstory
+|32-50|**WAU**|Tomomi Afterstory
 |33-15|**LAU**|Lee Jane Route
-|33-??|**???**|Lee Jane Afterstory
+|33-16|**TAU**|Lee Jane Afterstory (Starts pre-credits)
 
 ## Bad Ends
 
@@ -40,5 +40,5 @@
 |30-39|**ONA**|Bad End: Ai #1
 |30-47|**JPA**|Bad End: Ai #2
 |31-51|**ZOA**|Bad End: Mana
-|32-42|**XZU**|Bad End: Tomo
-|33-15|**???**|Bad End: Lee Jane
+|32-42|**OZU**|Bad End: Tomo
+|33-14|**OAU**|Bad End: Lee Jane
