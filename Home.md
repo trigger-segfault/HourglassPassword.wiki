@@ -22,6 +22,7 @@ Accessing different parts of the story, and applying them to a password.
 
 * **[[Scene Directory]]**
 * **[[Scenes of Interest]]**
+* **[[Combined Scenes]]**
 * **[[Branching Scenes]]**
 
 ## Helpful Links
