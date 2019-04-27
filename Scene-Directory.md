@@ -10,6 +10,10 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 
 If you notice that a Title-Chapter is skipped and not present in the list, it's likely because an earlier Title-Chapter contains this Chapter two. When this happens, both Title-Chapters share the same Scene ID. So far up to 3 Chapters have been observed in a single Scene ID. **TODO:** List all of these Scenes.
 
+#### Range
+
+Scene IDs are valid between **ZZZ** and **OAU**. Any ID after this will not be accepted by the Password Input Menu.
+
 ### Scene IDs Ending in Z
 
 |**Z**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
@@ -92,46 +96,24 @@ If you notice that a Title-Chapter is skipped and not present in the list, it's 
 
 ### Scene IDs Ending in U
 
-|**U**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-|**Z**|32-30|32-43|     |     |     |     |     |
-|**A**|32-31|32-8 |     |     |     |     |     |
-|**U**|32-32|32-45|     |     |     |     |     |
-|**E**|32-33|32-46|     |     |     |     |     |
-|**C**|32-6 |32-47|     |     |     |     |     |
-|**G**|32-34|32-48|     |     |     |     |     |
-|**W**|32-35|32-50|     |     |     |     |     |
-|**J**|32-36|32-51|     |     |     |     |     |
-|**L**|32-37|33-15|     |     |     |     |     |
-|**H**|32-38|33-10|     |     |     |     |     |
-|**N**|32-7 |33-11|     |     |     |     |     |
-|**P**|32-39|33-12|     |     |     |     |     |
-|**R**|32-40|33-2 |     |     |     |     |     |
-|**T**|To/\ |33-13|     |     |     |     |     |
-|**O**|32-41|33-14|     |     |     |     |     |
-|**X**|32-42|     |     |     |     |     |     |
-
-<!--
-Let's hide this one until we see if it's in use.
-|**U**|**L**|**H**|**N**|**P**|**R**|**T**|**O**|**X**
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-|**Z**|     |     |     |     |     |     |     |
-|**A**|     |     |     |     |     |     |     |
-|**U**|     |     |     |     |     |     |     |
-|**E**|     |     |     |     |     |     |     |
-|**C**|     |     |     |     |     |     |     |
-|**G**|     |     |     |     |     |     |     |
-|**W**|     |     |     |     |     |     |     |
-|**J**|     |     |     |     |     |     |     |
-|**L**|     |     |     |     |     |     |     |
-|**H**|     |     |     |     |     |     |     |
-|**N**|     |     |     |     |     |     |     |
-|**P**|     |     |     |     |     |     |     |
-|**R**|     |     |     |     |     |     |     |
-|**T**|     |     |     |     |     |     |     |
-|**O**|     |     |     |     |     |     |     |
-|**X**|     |     |     |     |     |     |     |
--->
+|**U**|**Z**|**A**
+|:---:|:---:|:---:
+|**Z**|32-30|32-43
+|**A**|32-31|32-8 
+|**U**|32-32|32-45
+|**E**|32-33|32-46
+|**C**|32-6 |32-47
+|**G**|32-34|32-48
+|**W**|32-35|32-50
+|**J**|32-36|32-51
+|**L**|32-37|33-15
+|**H**|32-38|33-10
+|**N**|32-7 |33-11
+|**P**|32-39|33-12
+|**R**|32-40|33-2 
+|**T**|To/\ |33-13
+|**O**|32-41|33-14
+|**X**|32-42|*Invalid*
 
 <!--
 # Templates
@@ -154,23 +136,4 @@ Let's hide this one until we see if it's in use.
 |**T**|     |     |     |     |     |     |     |
 |**O**|     |     |     |     |     |     |     |
 |**X**|     |     |     |     |     |     |     |
-
-|**#**|**L**|**H**|**N**|**P**|**R**|**T**|**O**|**X**
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
-|**Z**|
-|**A**|
-|**U**|
-|**E**|
-|**C**|
-|**G**|
-|**W**|
-|**J**|
-|**L**|
-|**H**|
-|**N**|
-|**P**|
-|**R**|
-|**T**|
-|**O**|
-|**X**|
 -->
