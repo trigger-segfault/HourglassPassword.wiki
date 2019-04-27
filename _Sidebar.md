@@ -5,11 +5,11 @@
 * **Passwords**
   * [[Password Structure]]
   * [[Password Input Glitch]]
-  * [[Extra Passwords]] <sup>Low Spoiler</sup>
+  * [[Extra Passwords]] <sup>Low Sp</sup>
 * **Flags**
-  * [[Flags]] <sup>High Spoiler</sup>
+  * [[Flags]] <sup>High Sp</sup>
 * **Scenes**
   * [[Scene Directory]]
-  * [[Scenes of Interest]] <sup>Low Spoiler</sup>
+  * [[Scenes of Interest]] <sup>Low Sp</sup>
   * [[Combined Scenes]]
   * [[Branching Scenes]]
