@@ -4,7 +4,7 @@ There is one scene that is an exception to these rules: The end of **24-8 (CJZ)*
 
 ### X Flag Cheat
 
-Whenever you reach a Branching Scene, there are two ways to get the positive outcome. A) By having the necessary flags, or B) Having the last letter in your password **F<sup>8</sup>** set to **X**. If you have the last letter as **X**, then the positive outcome is guaranteed, no matter what the rest of your flags may be. The positive outcome for each branch has been labeled with an **X** in the **X** column.
+Whenever you reach a Branching Scene, there are two ways to get the first outcome in the list. A) By having the necessary flags, or B) Having the last letter in your password **F<sup>8</sup>** set to **X**. If you have the last letter as **X**, then the first outcome is guaranteed, no matter what the rest of your flags may be. The first outcome for each branch has been labeled with an **X** in the **X** column.
 
 **Example:** The password `XTAZZZZX` will give you the the outcome **31-53 (UOA)** in the branch **Ma/\ (XTA)**, even though the flag conditions are not met.
 
