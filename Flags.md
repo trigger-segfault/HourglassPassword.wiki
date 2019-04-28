@@ -70,7 +70,7 @@ Choices and Scenes are denoted as Title-Chapter
 |25-32 , OHZ|`\| --A-`|Lee Jane Route
 |25-7  , ZNZ|`&  -T--`|Clear Upcoming Flag
 |25-35 , UNZ|`\| -U--`|Mana Route
-|25-46 , ZPZ<br>25-9  , UPZ|`&  PJ-A`|Clear Ai Reward/Love Letter/Upcoming Flags
+|25-46 , ZPZ<br>25-9  , UPZ|`&  PJ-A`|Clear Ai Reward/Ai Love Letter Help/Upcoming Flags
 |25-49 , CPZ|`\| -L--`|Mana Route
 
 <!--
@@ -87,15 +87,28 @@ Choices and Scenes are denoted as Title-Chapter
 |26-5  , TRZ|`&  ---J`|Clear Upcoming Flag
 |26-31 , ZTZ<br>26-32 , ATZ|`\| ---L`|Mirror Not Fixed
 
-## Title 27
+## Title 27<!--: Helping Tomo-chan-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
 
-## Title 28
+## Title 28<!--: Make a Decision-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
+|28-2  , UEA|`&  R--O`|Clear Love Letter Choice/Upcoming Flags
+|28-17 , EEA|`\| ---A`|Kaho Route
+|28-19 , WEA|`\| A---`|Ai Route
+|28-7  , OCA|`&  --JT`|Clear Kaho Spaghetti/Upcoming Flags
+|28-40 , XCA|`\| ---U`|Kaho Route
+|28-8  , EGA|`&  T--P`|Clear Upcoming Flags
+|28-44 , CGA|`\| U---`|Ai Route
+|28-45 , WGA|`\| ---C`|Kaho Route
+|28-9  , HGA|`&  --J-`|Clear Upcoming Flags
+|28-48 , PGA|`\| --L-`|Lee Jane Route
+|28-10 , ZWA|`&  O--J`|Clear Upcoming Flags
+|28-53 , AWA|`\| ---L`|Kaho Route
+|28-54 , UWA|`\| C---`|Ai Route
 
 # Heroine Routes
 
