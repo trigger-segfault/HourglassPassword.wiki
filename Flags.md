@@ -66,6 +66,10 @@ Choices and Scenes are denoted as Title-Chapter
 |:---------:|:-------:|:-----
 |25-13 , LLZ|`&  --P-`|Clear Redo/Upcoming Flag
 |25-21 , EHZ|`\| --C-`|Lee Jane Route
+|25-6  , RHZ|`&  OTO-`|Clear Early Lee Jane/Upcoming Flags
+|25-32 , OHZ|`\| --A-`|Lee Jane Route
+|25-7  , ZNZ|`&  -T--`|Clear Upcoming Flag
+|25-35 , UNZ|`\| -U--`|Mana Route
 
 ## Title 26
 
