@@ -7,7 +7,7 @@
   * [[Password Input Glitch]]
   * [[Extra Passwords]] <sup>⚠️</sup>
 * **Flags**
-  * [[Flags]] <sup>⚠️</sup>
+  * [[Flags Operations]] <sup>⚠️</sup>
 * **Scenes**
   * [[Scene Directory]]
   * [[Scenes of Interest]] <sup>⚠️</sup>
