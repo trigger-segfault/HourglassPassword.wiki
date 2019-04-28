@@ -29,11 +29,13 @@
 
 ## Bad Ends
 
+**Note:** Scene IDs for **26-71 (XAU)** are not accepted by the Password Input Menu. You must jump to **26-47 ()** or **26-58 ()** to reach the bad ending as the next scene.
+
 |Scene|ID     |Description
 |:---:|:-----:|:----------
 |23-15|**HQZ**|Bad End: Common #1
 |24-16|**ZLZ**|Bad End: Common #2
-|26-27|**???**|Bad End: Common #3
+|26-71|***XAU***|Bad End: Common #3
 |26-56|**???**|Bad End: Common #4
 |29-38|**???**|Bad End: Kaho #1
 |29-48|**???**|Bad End: Kaho #1
