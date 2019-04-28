@@ -15,7 +15,7 @@ Choices and Scenes are denoted as Title-Chapter
 
 ## Common Route
 
-### Title 21: Introduction
+### Title 21<!--: : Introduction-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
@@ -32,7 +32,7 @@ Choices and Scenes are denoted as Title-Chapter
 |21-60 , LEZ|`\| --A-`|Tomomi Route
 |21-65 , OEZ|`\| --U-`|Tomomi Route
 
-### Title 22: Meeting Mana
+### Title 22<!--: : Meeting Mana-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
@@ -42,7 +42,7 @@ Choices and Scenes are denoted as Title-Chapter
 |22-5  , JGZ|`&  --T-`|Clear Upcoming Flag
 |22-27 , TGZ|`\| --U-`|Mana Route
 
-### Title 23: Date with Kaho
+### Title 23<!--: : Date with Kaho-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
@@ -51,7 +51,7 @@ Choices and Scenes are denoted as Title-Chapter
 |23-18 , TWZ|`\| --L-`|Kaho Food: Spaghetti
 |23-22 , UJZ|`\| ---A`|Add Love Letter Choice
 
-### Title 24: Kaho Confession
+### Title 24<!--: : Kaho Confession-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
@@ -60,12 +60,16 @@ Choices and Scenes are denoted as Title-Chapter
 |24-5  , ELZ|`&  P--O`|Clear Love Letter and Upcoming Flags
 |24-19 , CLZ|`\| C---`|Suggested Mature Play
 
-### Title 25: Lee Jane, Ai, and Mana
+### Title 25<!--: Lee Jane, Ai, and Mana-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
 |25-13 , LLZ|`&  --P-`|Clear Redo/Upcoming Flag
 |25-21 , EHZ|`\| --C-`|Lee Jane Route
+
+## Title 26
+
+## Title 27
 
 ## Heroine Routes
 
