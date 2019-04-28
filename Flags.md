@@ -78,6 +78,8 @@ Choices and Scenes are denoted as Title-Chapter
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
+|26-2  , ARZ|`&  -ATT`<br>`\| ---C`|Clear Mana Flags<br>Clock Broken Flag
+|26-27 , NRZ|`&  ---H`|Clock Fixed (Negative flag)
 
 ## Title 27
 
