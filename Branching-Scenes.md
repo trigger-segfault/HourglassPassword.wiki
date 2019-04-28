@@ -26,5 +26,6 @@ Whenever you reach a Branching Scene, there are two ways to get the positive out
 |**K/\ , TPZ**|25-58 , OPZ<br>25-59 , XPZ|`& -OU- == -OU-`<br>`else`|**X**<br>-
 |**L/\ , ETZ**|26-34 , CTZ<br>26-35 , GTZ|`& ---L == ---L`<br>`else`|**X**<br>-
 |**M/\ , RTZ**|26-42 , TTZ<br>26-43 , OTZ<br>26-44 , XTZ|`& ---L == ---L`<br>`& ---C == ---C`<br>`else`|**X**<br>-<br>-
+|**N/\ , LAA**|26-29 , HAA<br>36-30 , NAA|`& U--- == U---`<br>`else`|**X**<br>-
 |**Ma/\ , XTA**|31-53 , UOA<br>31-51 , ZOA|`& -W-- == -W--`<br>`else`|**X**<br>-
 |**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`else`|**X**<br>-
