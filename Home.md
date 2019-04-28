@@ -1,6 +1,6 @@
 # Hourglass of Summer: Documentation Wiki
 
-<p align="center"><img alt="Hourglass of Summer: Password Wiki" src="https://i.imgur.com/6L4EYpm.png"></p>
+<p align="center"><img alt="Hourglass of Summer: Password Wiki Logo" src="https://i.imgur.com/66p3y93.png"></p>
 
 <sup>⌛</sup> *Pages with* ⚠️ *contain some spoilers* <sup>⌛</sup><!--⚠️-->
 
