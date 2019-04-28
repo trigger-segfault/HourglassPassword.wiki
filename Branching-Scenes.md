@@ -30,8 +30,8 @@ Whenever you reach a Branching Scene, there are two ways to get the positive out
 |**O/\ , EOZ**|26-47 , COZ|*always*|-
 |**P/\ , LAA**|27-29 , HAA<br>27-30 , NAA|`& U--- == U---`<br>`else`|**X**<br>-
 |**Q/\ , ACA**|28-31 , ECA<br>28-30 , UCA|`& --L- == --L-`<br>`else`|**X**<br>-
-|**R/\ , GGA**|28-??, ???||-
-|**S/\ , NGA**|28-??, ???||-
-|**T/\ , GWA**|28-16 , JWA<br>30-16 , AHA<br>33-15 , LUA|`& ---X == ---X`<br>`& J--- == J---`<br>`& --.- == --.-`|**X**<br>-<br>-
+|**R/\ , GGA**|28-45 , WGA<br>28-46 , JGA|`& ---U == ---U`<br>`else`|**X**<br>-
+|**S/\ , NGA**|28-48 , PGA<br>28-49 , RGA|`& --A- == --A-`<br>`else`|**X**<br>-
+|**T/\ , GWA**|28-16 , JWA<br>30-16 , AHA<br>33-15 , LUA|`& ---X == ---X`<br>`& J--- == J---`<br>`else`|**X**<br>-<br>-
 |**Ma/\ , XTA**|31-53 , UOA<br>31-51 , ZOA|`& -W-- == -W--`<br>`else`|**X**<br>-
 |**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`else`|**X**<br>-
