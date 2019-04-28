@@ -21,5 +21,6 @@ Whenever you reach a Branching Scene, there are two ways to get the positive out
 |**24-8 , CJZ**|24-2 , GJZ<br>24-3 , WJZ|`& ---A == ---Z`<br>`& ---A == ---A`|-<br>**X**
 |**G/\ , OJZ**|24-15 , XJZ<br>24-16 , ZLZ|`& --C- == --Z-`<br>`& --C- == --C-`|-<br>**X**
 |**H/\ , AHZ**|25-20 , UHZ<br>25-21 , EHZ|`& AU-- != AU--`<br>`& AU-- == AU--`|-<br>**X**
+|**I/\ , GNZ**|25-38 WNZ, <br>25-39 , JNZ<br>25-40 , LNZ|`& ---W == ---U`<br>`& ---C == ---C`<br>`& ---W == ---Z`|-<br>**X**<br>-
 |**Ma/\ , XTA**|31-51 , ZOA<br>31-53 , UOA|`& -W-- != -W--`<br>`& -W-- == -W--`|-<br>**X**
 |**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`& ---X != ---X`|**X**<br>-
