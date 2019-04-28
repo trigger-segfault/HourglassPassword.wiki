@@ -10,7 +10,7 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 
 If you notice that a Title-Chapter is skipped and not present in the list, it's likely because an earlier Title-Chapter contains this Chapter two. When this happens, both Title-Chapters share the same Scene ID. So far up to 3 Chapters have been observed in a single Scene ID. **TODO:** List all of these Scenes.
 
-**Scene IDs Remaining:** 67
+**Scene IDs Remaining:** 65
 
 #### Range
 
@@ -63,15 +63,15 @@ Scene IDs are valid between **ZZZ** and **OAU**. Any ID after this will not be a
 |**A**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**|26-70|27-22|27-7 |27-48|28-29|28-41|28-10|
-|**A**|27-11|     |27-35|28-15| Q/\ |28-42|28-53|
+|**A**|27-11|     |27-35|28-15|28-11|28-42|28-53|
 |**U**|27-2 |27-24|27-36|28-2 |28-30|28-43|28-54|
 |**E**|27-12|27-5 |27-37|28-17|28-31|28-8 |28-56|
 |**C**|27-13|     |27-8 |28-18|*28-32*|28-44|28-57|
 |**G**|27-14|     |27-28|28-3 |28-33| R/\ | T/\ |
 |**W**|27-15|27-27|27-39|28-19|28-5 |28-45| U/\ |
-|**J**|27-3 |27-28|27-40|     |28-34|28-46|29-16|
+|**J**|27-3 |27-28|27-40|28-20|28-34|28-46|29-16|
 |**L**|27-16| P/\ |27-9 |28-21|28-6 |28-47|     |
-|**H**|     |27-29|     |     |28-35|28-9 |     |
+|**H**|     |27-29|     |28-22|28-35|28-9 |     |
 |**N**|27-18|27-30|27-42|28-23|28-36| S/\ |     |
 |**P**|27-19|27-31|27-43|28-24|28-37|28-48|     |
 |**R**|27-20|27-6 |27-44|28-25|28-38|28-49|     |
