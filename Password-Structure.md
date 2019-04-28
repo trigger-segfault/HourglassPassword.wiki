@@ -70,7 +70,7 @@ See [[Password Input Glitch]] for more information on this issue.
 
 ### Flag Data
 
-Flag Data is a set of 16 bits that the game uses to store variables used by scenes to determine the next scene to play. Identified flags can be found in [[Flags]].
+Flag Data is a set of 16 bits that the game uses to store variables used by scenes to determine the next scene to play. Identified flags can be found in [[Flags Operations]].
 
 ### Scene ID
 
