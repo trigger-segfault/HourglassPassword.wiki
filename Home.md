@@ -16,7 +16,7 @@ Details about how a game state password is structured and how the game handles t
 
 Flags used by the game to keep track of the choices you've made, and applying them to a password.
 
-* **[[Flags]]** <sup>⚠️</sup>
+* **[[Flags Operations]]** <sup>⚠️</sup>
 
 #### Game Scenes
 
