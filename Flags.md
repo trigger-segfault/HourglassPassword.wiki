@@ -13,13 +13,13 @@ Choices and Scenes are denoted as Title-Chapter
 |     |      |     |      |**N**|`1010`|     |      
 |     |      |     |      |**R**|`1100`|     |      
 
-## Common Route
+# Common Route
 
 ### Title 21<!--: : Introduction-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
-|21-18 , ZZZ|`=  ZZZZ`|Clear All Flags
+|21-18 , ZZZ|`&  ZZZZ`|Clear All Flags
 |21-30 , UAZ|`\| A---`|Lee Jane Route
 |21-37 , HAZ|`\| W---`|Tomomi will complain about call on 27-29 instead of 27-30
 |21-39 , RAZ|`\| L---`|Song from a television hero show ???
@@ -69,9 +69,30 @@ Choices and Scenes are denoted as Title-Chapter
 
 ## Title 26
 
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+
 ## Title 27
 
-## Heroine Routes
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+
+## Title 28
+
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+
+# Heroine Routes
+
+### Title 29: Kaho Route
+
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
+
+### Title 30: Ai Route
+
+|Scene      |Flag Op  |Reason
+|:---------:|:-------:|:-----
 
 ### Title 31: Mana Route
 
@@ -90,3 +111,7 @@ Choices and Scenes are denoted as Title-Chapter
 |32-31 , AZU|`\| ---U`|Tomo Good End
 |32-35 , WZU|`\| ---C`|Tomo Good End
 |32-39 , PZU|`\| ---L`|Tomo Good End
+
+### Title 33: Lee Jane Route
+
+*Lee Jane's route has no flags.*
