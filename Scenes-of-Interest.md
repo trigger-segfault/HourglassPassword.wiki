@@ -29,7 +29,7 @@
 
 ## Bad Ends
 
-**Note:** Scene IDs for **26-71 (XAU)** are not accepted by the Password Input Menu. You must jump to **26-47 ()** or **26-58 ()** to reach the bad ending as the next scene.
+**Note:** Scene IDs for **26-71 (XAU)** are not accepted by the Password Input Menu. You must jump to **26-47 (COZ)** or **26-58 ()** to reach the bad ending as the next scene.
 
 |Scene|ID     |Description
 |:---:|:-----:|:----------
