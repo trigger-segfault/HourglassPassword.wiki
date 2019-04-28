@@ -70,16 +70,22 @@ Choices and Scenes are denoted as Title-Chapter
 |25-32 , OHZ|`\| --A-`|Lee Jane Route
 |25-7  , ZNZ|`&  -T--`|Clear Upcoming Flag
 |25-35 , UNZ|`\| -U--`|Mana Route
-|25-46 , ZPZ|`&  PJ-A`|Clear Ai Reward/Love Letter/Upcoming Flags
-|25-9  , UPZ|`&  PJ-A`|Clear Ai Reward/Love Letter/Upcoming Flags
+|25-46 , ZPZ<br>25-9  , UPZ|`&  PJ-A`|Clear Ai Reward/Love Letter/Upcoming Flags
 |25-49 , CPZ|`\| -L--`|Mana Route
 
-## Title 26
+<!--
+|25-46 , ZPZ|`&  PJ-A`|Clear Ai Reward/Love Letter/Upcoming Flags
+|25-9  , UPZ|`&  PJ-A`|Clear Ai Reward/Love Letter/Upcoming Flags
+-->
+
+## Title 26<!--: Diving Competition-->
 
 |Scene      |Flag Op  |Reason
 |:---------:|:-------:|:-----
 |26-2  , ARZ|`&  -ATT`<br>`\| ---C`|Clear Mana Flags<br>Clock Broken Flag
 |26-27 , NRZ|`&  ---H`|Clock Fixed (Negative flag)
+|26-5  , TRZ|`&  ---J`|Clear Upcoming Flag
+|26-31 , ZTZ<br>26-32 , ATZ|`\| ---L`|Mirror Not Fixed
 
 ## Title 27
 
