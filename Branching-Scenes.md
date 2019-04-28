@@ -14,7 +14,7 @@ Whenever you reach a Branching Scene, there are two ways to get the positive out
 |:-----------:|:----------|:---------|:---:
 |**A/\ , ZZZ**|21-18 , AZZ|*always*|-
 |**B/\ , AEZ**|21-18 , AZZ|*always*|-
-|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|*Tomo Route*<br>`else`|**X**<br>-
+|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|`& CLE- == CLE-`<br>`else`|**X**<br>-
 |**D/\ , RCZ**|22-15 , TCZ<br>22-16 , OCZ|`& -C-- == -C--`<br>`else`|**X**<br>-
 |**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`& ---U == ---U`<br>`& ---C == ---C`<br>`else`|**X**<br>-<br>-
 |**F/\ , JWZ**|23-15 , HQZ<br>23-14 , LWZ|`& --C- == --C-`<br>`else`|**X**<br>-
@@ -33,5 +33,6 @@ Whenever you reach a Branching Scene, there are two ways to get the positive out
 |**R/\ , GGA**|28-45 , WGA<br>28-46 , JGA|`& ---U == ---U`<br>`else`|**X**<br>-
 |**S/\ , NGA**|28-48 , PGA<br>28-49 , RGA|`& --A- == --A-`<br>`else`|**X**<br>-
 |**T/\ , GWA**|28-16 , JWA<br>30-16 , AHA<br>33-15 , LUA|`& ---X == ---X`<br>`& J--- == J---`<br>`else`|**X**<br>-<br>-
+|**U/\ , WWA**|28-16 , JWA|*always*|-
 |**Ma/\ , XTA**|31-53 , UOA<br>31-51 , ZOA|`& -W-- == -W--`<br>`else`|**X**<br>-
 |**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`else`|**X**<br>-
