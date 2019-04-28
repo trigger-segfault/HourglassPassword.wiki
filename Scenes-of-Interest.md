@@ -37,6 +37,7 @@
 |24-16|**ZLZ**|Bad End: Common #2
 |26-71|***XAU***|Bad End: Common #3
 |26-55|**XOZ**|Bad End: Common #4
+|33-15|**LAU**|Bad End: Common #5
 |29-38|**???**|Bad End: Kaho #1
 |29-48|**???**|Bad End: Kaho #1
 |30-39|**ONA**|Bad End: Ai #1
