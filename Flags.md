@@ -70,6 +70,8 @@ Choices and Scenes are denoted as Title-Chapter
 |25-32 , OHZ|`\| --A-`|Lee Jane Route
 |25-7  , ZNZ|`&  -T--`|Clear Upcoming Flag
 |25-35 , UNZ|`\| -U--`|Mana Route
+|25-9  , UPZ|`&  PJ-A`|Clear Ai Reward/Ai Love Letter/Upcoming Flags
+|25-49 , CPZ|`\| -L--`|Mana Route
 
 ## Title 26
 
