@@ -14,15 +14,17 @@ Whenever you reach a Branching Scene, there are two ways to get the positive out
 |:-----------:|:----------|:---------|:---:
 |**A/\ , ZZZ**|21-18 , AZZ|*always*|-
 |**B/\ , AEZ**|21-18 , AZZ|*always*|-
-|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|Tomo Route<br>Not Tomo Route|**X**<br>-
-|**D/\ , RCZ**|22-15 , TCZ<br>22-16 , OCZ|`& -C-- == -C--`<br>`& -C-- == -Z--`|**X**<br>-
-|**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`& ---U == ---U`<br>`& ---W == ---C`<br>`& ---W == ---Z`|**X**<br>-<br>-
-|**F/\ , JWZ**|23-14 , LWZ<br>23-15 , HQZ|`& --C- == --Z-`<br>`& --C- == --C-`|-<br>**X**
-|**24-8 , CJZ**|24-2 , GJZ<br>24-3 , WJZ|`& ---A == ---Z`<br>`& ---A == ---A`|-<br>**X**
-|**G/\ , OJZ**|24-15 , XJZ<br>24-16 , ZLZ|`& --C- == --Z-`<br>`& --C- == --C-`|-<br>**X**
-|**H/\ , AHZ**|25-20 , UHZ<br>25-21 , EHZ|`& AU-- != AU--`<br>`& AU-- == AU--`|-<br>**X**
-|**I/\ , GNZ**|25-38 , WNZ<br>25-39 , JNZ<br>25-40 , LNZ|`& ---W == ---U`<br>`& ---C == ---C`<br>`& ---W == ---Z`|-<br>**X**<br>-
-|**J/\ , TNZ**|25-44 , ONZ<br>25-45 , XNZ<br>|`& C--- == C---`<br>`& C--- == Z---`|**X**<br>-
-|**K/\ , TPZ**|25-58 , OPZ<br>25-59 , XPZ|`& -OU- == -OU-`<br>`& -OU- != -OU-`|**X**<br>-
-|**Ma/\ , XTA**|31-51 , ZOA<br>31-53 , UOA|`& -W-- != -W--`<br>`& -W-- == -W--`|-<br>**X**
-|**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`& ---X != ---X`|**X**<br>-
+|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|*Tomo Route*<br>`else`|**X**<br>-
+|**D/\ , RCZ**|22-15 , TCZ<br>22-16 , OCZ|`& -C-- == -C--`<br>`else`|**X**<br>-
+|**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`& ---U == ---U`<br>`& ---C == ---C`<br>`else`|**X**<br>-<br>-
+|**F/\ , JWZ**|23-15 , HQZ<br>23-14 , LWZ|`& --C- == --C-`<br>`else`|**X**<br>-
+|**24-8 , CJZ**|24-3 , WJZ<br>24-2 , GJZ|`& ---A == ---A`<br>`else`|**X**<br>-
+|**G/\ , OJZ**|24-16 , ZLZ<br>24-15 , XJZ|`& --C- == --C-`<br>`else`|**X**<br>-
+|**H/\ , AHZ**|25-21 , EHZ<br>25-20 , UHZ|`& AU-- == AU--`<br>`else`|**X**<br>-
+|**I/\ , GNZ**|25-39 , JNZ<br>25-38 , WNZ<br>25-40 , LNZ|`& ---C == ---C`<br>`& ---U == ---U`<br>`else`|**X**<br>-<br>-
+|**J/\ , TNZ**|25-44 , ONZ<br>25-45 , XNZ|`& C--- == C---`<br>`else`|**X**<br>-
+|**K/\ , TPZ**|25-58 , OPZ<br>25-59 , XPZ|`& -OU- == -OU-`<br>`else`|**X**<br>-
+|**L/\ , ETZ**|26-34 , CTZ<br>26-35 , GTZ|`& ---L == ---L`<br>`else`|**X**<br>-
+|**M/\ , RTZ**|26-42 , TTZ<br>26-43 , OTZ<br>26-44 , XTZ|`& ---L == ---L`<br>`& ---C == ---C`<br>`else`|**X**<br>-<br>-
+|**Ma/\ , XTA**|31-53 , UOA<br>31-51 , ZOA|`& -W-- == -W--`<br>`else`|**X**<br>-
+|**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`else`|**X**<br>-
