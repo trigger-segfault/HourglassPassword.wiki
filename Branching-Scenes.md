@@ -10,34 +10,34 @@ Whenever you reach a Branching Scene, there are two ways to get the first outcom
 
 ## Common Route
 
-|Branch       |Jumps      |Conditions|  X
-|:-----------:|:----------|:---------|:---:
-|**A/\ , ZZZ**|21-18 , AZZ|*always*|-
-|**B/\ , AEZ**|21-18 , AZZ|*always*|-
-|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|`& CLE- == CLE-`<br>`else`|**X**<br>-
-|**D/\ , RCZ**|22-15 , TCZ<br>22-16 , OCZ|`& -C-- == -C--`<br>`else`|**X**<br>-
-|**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`& ---U == ---U`<br>`& ---C == ---C`<br>`else`|**X**<br>-<br>-
-|**F/\ , JWZ**|23-15 , HQZ<br>23-14 , LWZ|`& --C- == --C-`<br>`else`|**X**<br>-
-|**24-8 , CJZ**|24-3 , WJZ<br>24-2 , GJZ|`& ---A == ---A`<br>`else`|**X**<br>-
-|**G/\ , OJZ**|24-16 , ZLZ<br>24-15 , XJZ|`& --C- == --C-`<br>`else`|**X**<br>-
-|**H/\ , AHZ**|25-21 , EHZ<br>25-20 , UHZ|`& AU-- == AU--`<br>`else`|**X**<br>-
-|**I/\ , GNZ**|25-39 , JNZ<br>25-38 , WNZ<br>25-40 , LNZ|`& ---C == ---C`<br>`& ---U == ---U`<br>`else`|**X**<br>-<br>-
-|**J/\ , TNZ**|25-44 , ONZ<br>25-45 , XNZ|`& C--- == C---`<br>`else`|**X**<br>-
-|**K/\ , TPZ**|25-58 , OPZ<br>25-59 , XPZ|`& -OU- == -OU-`<br>`else`|**X**<br>-
-|**L/\ , ETZ**|26-34 , CTZ<br>26-35 , GTZ|`& ---L == ---L`<br>`else`|**X**<br>-
-|**M/\ , RTZ**|26-42 , TTZ<br>26-43 , OTZ<br>26-44 , XTZ|`& ---L == ---L`<br>`& ---C == ---C`<br>`else`|**X**<br>-<br>-
-|**N/\ , AOZ**|26-46 , UOZ|*always*|-
-|**O/\ , EOZ**|26-47 , COZ|*always*|-
-|**P/\ , LAA**|27-29 , HAA<br>27-30 , NAA|`& U--- == U---`<br>`else`|**X**<br>-
-|**Q/\ , ACA**|28-31 , ECA<br>28-30 , UCA|`& --L- == --L-`<br>`else`|**X**<br>-
-|**R/\ , GGA**|28-45 , WGA<br>28-46 , JGA|`& ---U == ---U`<br>`else`|**X**<br>-
-|**S/\ , NGA**|28-48 , PGA<br>28-49 , RGA|`& --A- == --A-`<br>`else`|**X**<br>-
-|**T/\ , GWA**|28-16 , JWA<br>30-16 , AHA<br>33-15 , LUA|`& ---X == ---X`<br>`& J--- == J---`<br>`else`|**X**<br>-<br>-
-|**U/\ , WWA**|28-16 , JWA|*always*|-
+|Branch       |Jumps      |Flags|  X
+|:------------|:----------|:----|:---:
+|**A/\ , ZZZ**|21-18 , AZZ|`----`|-
+|**B/\ , AEZ**|21-18 , AZZ|`----`|-
+|**C/\ , ZCZ**|21-67 , ACZ<br>21-68 , UCZ|`CLE-`<br>`----`|**X**<br>-
+|**D/\ , RCZ**|22-15 , TCZ<br>22-16 , OCZ|`-C--`<br>`----`|**X**<br>-
+|**E/\ , UGZ**|22-19 , EGZ<br>22-20 , CGZ<br>22-21 , GGZ|`---U`<br>`---C`<br>`----`|**X**<br>-<br>-
+|**F/\ , JWZ**|23-15 , HQZ<br>23-14 , LWZ|`--C-`<br>`----`|**X**<br>-
+|**24-8 , CJZ**|24-3 , WJZ<br>24-2  , GJZ|`---A`<br>`----`|**X**<br>-
+|**G/\ , OJZ**|24-16 , ZLZ<br>24-15 , XJZ|`--C-`<br>`----`|**X**<br>-
+|**H/\ , AHZ**|25-21 , EHZ<br>25-20 , UHZ|`AU--`<br>`----`|**X**<br>-
+|**I/\ , GNZ**|25-39 , JNZ<br>25-38 , WNZ<br>25-40 , LNZ|`---C`<br>`---U`<br>`----`|**X**<br>-<br>-
+|**J/\ , TNZ**|25-44 , ONZ<br>25-45 , XNZ|`C---`<br>`----`|**X**<br>-
+|**K/\ , TPZ**|25-58 , OPZ<br>25-59 , XPZ|`-OU-`<br>`----`|**X**<br>-
+|**L/\ , ETZ**|26-34 , CTZ<br>26-35 , GTZ|`---L`<br>`----`|**X**<br>-
+|**M/\ , RTZ**|26-42 , TTZ<br>26-43 , OTZ<br>26-44 , XTZ|`---L`<br>`---C`<br>`----`|**X**<br>-<br>-
+|**N/\ , AOZ**|26-46 , UOZ|`----`|-
+|**O/\ , EOZ**|26-47 , COZ|`----`|-
+|**P/\ , LAA**|27-29 , HAA<br>27-30 , NAA|`U---`<br>`----`|**X**<br>-
+|**28-19 , ACA**|28-31 , ECA<br>28-30 , UCA|`--L-`<br>`----`|**X**<br>-
+|**R/\ , GGA**|28-45 , WGA<br>28-46 , JGA|`---U`<br>`----`|**X**<br>-
+|**S/\ , NGA**|28-48 , PGA<br>28-49 , RGA|`--A-`<br>`----`|**X**<br>-
+|**T/\ , GWA**|28-16 , JWA<br>30-16 , AHA<br>33-15 , LUA|`---X`<br>`J---`<br>`----`|**X**<br>-<br>-
+|**U/\ , WWA**|28-16 , JWA|`----`|-
 
 ## Heroine Routes
 
-|Branch       |Jumps      |Conditions|  X
-|:-----------:|:----------|:---------|:---:
-|**Ma/\ , XTA**|31-53 , UOA<br>31-51 , ZOA|`& -W-- == -W--`<br>`else`|**X**<br>-
-|**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`& ---X == ---X`<br>`else`|**X**<br>-
+|Branch       |Jumps      |Flags|  X
+|:-----------:|:----------|:----|:---:
+|**Ma/\ , XTA**|31-53 , UOA<br>31-51 , ZOA|`-W--`<br>`----`|**X**<br>-
+|**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`---X`<br>`----`|**X**<br>-
