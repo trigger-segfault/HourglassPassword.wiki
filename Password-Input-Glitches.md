@@ -4,7 +4,7 @@ When inputting a password, every time you set the 4th letter **C<sup>4</sup>** o
 
 The **X<sup>4</sup>** position will cause headaches for anyone trying to access the early scenes at the beginning of the game as this will make the Scene ID invalid and the password unusable without replacing the first 3 letters. On the other hand, **X<sup>8</sup>** seems to be taken care of by how the game clears its flags, this bug should only be an issue if you are manipulating the passwords yourself.
 
-<!--The **X<sup>8</sup>** position *may* cause issues when trying to continue Kaho's or Tomomi's route, as this willchange all garbage letter flags and invalidate the checksum if any existed.-->
+<!--The **X<sup>8</sup>** position *may* cause issues when trying to continue Kaho's or Tomomi's route, as this will change all garbage letter flags and invalidate the checksum if any existed.-->
 
 For example, trying to enter in the following passwords will result in the password on the right. For the **In-Game** result in the bottom right, **B** is a [[Garbage Letter|Password Structure#garbage-letters]].
 
@@ -17,7 +17,7 @@ For example, trying to enter in the following passwords will result in the passw
 
 The basic solution is to just navigate to whichever position **X** appears in the password and input **X** as normal, then use the arrow buttons to move password cursor and input the rest of the letters in the password. You must not enter in **X** again in either slot 4 or slot 8 after entering in the rest of the password as it will just cause the same problem to happen again.
 
-You **should not** enter in letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, as you may risk triggering the [[Password Navigation Crash|Password Input Glitch#password-navigation-crash]]
+You **should not** enter in letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, as you may risk triggering the [[Password Navigation Crash|Password Input Glitches#password-navigation-crash]]
 
 ### Fast Solution for X<sup>4</sup>
 
@@ -40,7 +40,7 @@ First move the password cursor to the 8th slot then enter **X**, then move it to
 
 # Password Navigation Crash
 
-The Password Navigation Crash is a subglitch directly associated with the [[Propagating X Input|Password Input Glitch#propagating-x-input-invalid-x]] glitch. If you enter in [[Garbage Letters|Password Structure#garbage-letters]] (B, D, F, I, K, M, Q, S, V, Y) for any of the 3 letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, then when you try to navigate the password cursor back to the that letter slot, the game will crash.
+The Password Navigation Crash is a subglitch directly associated with the [[Propagating X Input|Password Input Glitches#propagating-x-input-invalid-x]] glitch. If you enter in [[Garbage Letters|Password Structure#garbage-letters]] (B, D, F, I, K, M, Q, S, V, Y) for any of the 3 letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, then when you try to navigate the password cursor back to the that letter slot, the game will crash.
 
 ### Workaround
 
