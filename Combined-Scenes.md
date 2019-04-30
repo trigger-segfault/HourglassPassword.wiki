@@ -4,9 +4,11 @@ Combined Scenes are Scene IDs that span multiple Chapters in a Title. Combined S
 |ID     |1st  |2nd  |3rd
 |:-----:|:---:|:---:|:---:
 |**GAZ**|21-33|21-34|
+|**ULZ**|24-18|24-21|
 |**PPZ**|25-55|25-56|
 |**WTZ**|26-36|26-37|
 |**AEA**|28-15|28-16|
 |**TEA**|28-26|28-27|
 |**NCA**|28-36|28-38|
 |**UWA**|28-54|28-55|
+|**LPA**|30-48|30-49|
