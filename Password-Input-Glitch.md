@@ -21,7 +21,7 @@ You **should not** enter in letters before inputting **X<sup>4</sup>** or **X<su
 
 ### Fast Solution for X<sup>4</sup>
 
-When inputting your password, set the 2nd letter **S<sup>2</sup>** of your password to **Z** and the 4th letter **G<sup>4</sup>** to **O**.
+During input, set the 2nd letter **S<sup>2</sup>** of your password to **Z** and the 4th letter **G<sup>4</sup>** to **O**.
 
 This solution works by swapping out the first garbage letter with the real value of zero (**Z**) and modifying the Garbage Checksum appropriately. You can freely modify any other amount of Garbage Letters and recalculate the password, but this way requires little memorization.
 
@@ -40,7 +40,7 @@ First move the password cursor to the 8th slot then enter **X**, then move it to
 
 # Password Navigation Crash
 
-The Password Navigation Crash is a subglitch directly associated with the [[Propagating X Input|Password Input Glitch#propagating-x-input-invalid-4]] glitch. If you enter in [[Garbage Letters|Password Structure#garbage-letters]] (B, D, F, I, K, M, Q, S, V, Y) for any of the 3 letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, then when you try to navigate the password cursor back to the that letter slot, the game will crash.
+The Password Navigation Crash is a subglitch directly associated with the [[Propagating X Input|Password Input Glitch#propagating-x-input-invalid-x]] glitch. If you enter in [[Garbage Letters|Password Structure#garbage-letters]] (B, D, F, I, K, M, Q, S, V, Y) for any of the 3 letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, then when you try to navigate the password cursor back to the that letter slot, the game will crash.
 
 ### Workaround
 
