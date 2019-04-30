@@ -64,9 +64,7 @@ The garbage checksum is the **only** part of the password that actually enforces
 
 #### Invalid X
 
-A bug in the game causes **X** to be an invalid garbage checksum even when all four letters are garbage letters. The only solution to get the game to accept your password input, is to change at least one of these letters to **Z** and then change the garage checksum to reflect that. An easy method is to replace the **S<sup>2</sup>** letter with **Z** and change the garbage checksum to **O** (`1110`).
-
-See [[Password Input Glitch]] for more information on this issue.
+A bug in the Password Input Menu causes **X** to be an invalid garbage checksum by overwriting the 3 previously entered letters. See [[Propagating X Input|Password Input Glitches#propagating-x-input-invalid-x-input]] for more information on this issue and how to solve it.
 
 ### Flag Data
 
@@ -76,7 +74,7 @@ Flag Data is a set of 16 bits that the game uses to store variables used by scen
 
 Scene IDs are a number assigned to a Title-Chapter combination. They must be located in [[Scene Directory]].
 
-The value of the scene ID is structured as follows: `--33 2222 1111` where each number is the associated letter in the password, and `-` denotes the random unused bits as outlined below.
+The value of the scene ID is structured as follows: `--33 2222 1111` where each bit is the associated letter bit in the password, and `-` denotes the random unused bits as outlined below.
 
 #### 3rd Scene ID Letter
 
