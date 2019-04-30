@@ -1,6 +1,6 @@
 Combined Scenes are Scene IDs that span multiple Chapters in a Title. Combined Scenes are only listed in [[Scene Directory]] as the first scene Title-Chapter, the rest should be found here.
 
-There is at least one instance where a Title-Chapter appears as a second scene in a combined scene, and also has its own Scene ID in other paths. That being scene **28-38**.
+There is at least one instance where a Title-Chapter appears as a second scene in a combined scene, and also has its own Scene ID in other paths. That being scene **28-38 <sup>RCA</sup>**.
 
 ## Combined Scenes
 |ID     |1st  |2nd  |3rd
