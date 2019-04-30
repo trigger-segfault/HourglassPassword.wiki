@@ -13,7 +13,7 @@ Choices and Scenes are denoted as Title-Chapter
 |     |      |     |      |**N**|`1010`|     |      
 |     |      |     |      |**R**|`1100`|     |      
 
-# Common Route
+## Common Route
 
 ### Title 21<!--: : Introduction-->
 
@@ -78,7 +78,7 @@ Choices and Scenes are denoted as Title-Chapter
 |25-9  , UPZ|`&  PJ-A`|Clear Ai Reward/Love Letter/Upcoming Flags
 -->
 
-## Title 26<!--: Diving Competition-->
+### Title 26<!--: Diving Competition-->
 
 |Scene      |Flag Op  |Reason
 |:----------|:-------:|:-----
@@ -87,12 +87,12 @@ Choices and Scenes are denoted as Title-Chapter
 |26-5  , TRZ|`&  ---J`|Clear Upcoming Flag
 |26-31 , ZTZ<br>26-32 , ATZ|`\| ---L`|Mirror Not Fixed
 
-## Title 27<!--: Helping Tomo-chan-->
+### Title 27<!--: Helping Tomo-chan-->
 
-|Scene      |Flag Op  |Reason
-|:----------|:-------:|:-----
 
-## Title 28<!--: Make a Decision-->
+*Title 27 has no flags.*
+
+### Title 28<!--: Make a Decision-->
 
 |Scene      |Flag Op  |Reason
 |:----------|:-------:|:-----
@@ -110,7 +110,7 @@ Choices and Scenes are denoted as Title-Chapter
 |28-53 , AWA|`\| ---L`|Kaho Route
 |28-54 , UWA|`\| C---`|Ai Route
 
-# Heroine Routes
+## Heroine Routes
 
 ### Title 29: Kaho Route
 
@@ -119,8 +119,7 @@ Choices and Scenes are denoted as Title-Chapter
 
 ### Title 30: Ai Route
 
-|Scene      |Flag Op  |Reason
-|:----------|:-------:|:-----
+*Ai's route has no flags.*
 
 ### Title 31: Mana Route
 
