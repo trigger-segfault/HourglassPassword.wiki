@@ -33,6 +33,8 @@ There are some branches that do not have a unique scene ID for the condition. It
 
 |Branch                 |Parents   |Jumps      |Flags
 |:----------------------|:------------|:----------|:-----
+|**Ka/\ <sup>HLA</sup>**|29-8 <sup>JLA</sup><br>*<sup>(Choice 2)</sup>*|29-46 <sup>PLA</sup><br>29-45 <sup>NLA</sup>|`-LU-`<br>`----`
+|**Kb/\ <sup>TLA</sup>**|29-47 <sup>RLA</sup>|29-49 <sup>XLA</sup><br>29-48 <sup>OLA</sup>|`-LU-`<br>`----`
 |**Ma/\ <sup>XTA</sup>**|31-49 <sup>TTA</sup>|31-53 <sup>UOA</sup><br>31-51 <sup>ZOA</sup>|`-W--`<br>`----`
 |**To/\ <sup>TZU</sup>**|32-39 <sup>PZU</sup><br>32-40 <sup>RZU</sup>|32-41 <sup>OZU</sup><br>32-42 <sup>XZU</sup>|`---X`<br>`----`
 |**Le/\ <sup>LAU</sup>**|33-15 <sup>LAU</sup>|33-11 <sup>NAU</sup><br>33-10 <sup>HAU</sup>|`--R-`<br>`----`
