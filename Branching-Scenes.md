@@ -41,3 +41,4 @@ Whenever you reach a Branching Scene, there are two ways to get the first outcom
 |:-----------:|:----------|:----|:---:
 |**Ma/\ , XTA**|31-53 , UOA<br>31-51 , ZOA|`-W--`<br>`----`|**X**<br>-
 |**To/\ , TZU**|32-41 , OZU<br>32-42 , XZU|`---X`<br>`----`|**X**<br>-
+|**33-15 , LAU**|33-11 , NAU<br>33-10 , HAU|`--R-`<br>`----`|
