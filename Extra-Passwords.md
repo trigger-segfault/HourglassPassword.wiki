@@ -5,7 +5,7 @@ The password for the Music Gallery is unlocked after the credits for any bad end
 |Gallery             |Password  |Location
 |:-------------------|:--------:|:------:
 |Music Gallery       |`BGMMODES`|50-1
-|CG Gallery: Kaho    |`HOKAHOKA`|??-1
+|CG Gallery: Kaho    |`HOKAHOKA`|48-1
 |CG Gallery: Ai      |`ILOVEYOU`|44-1
 |CG Gallery: Mana    |`DAYIMAOU`|45-1
 |CG Gallery: Tomomi  |`TOMOTOMO`|46-1
