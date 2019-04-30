@@ -134,9 +134,13 @@ Choices and Scenes are denoted as Title-Chapter
 
 |Scene      |Flag Op  |Reason
 |:----------|:-------:|:-----
+|32-4  , HXA|`&  ---O`|Clear Upcoming Flag
 |32-24 , PXA|`\| ---A`|Tomo Good End
+|32-5  , XXA|`&  ---T`|Clear Upcoming Flag
 |32-31 , AZU|`\| ---U`|Tomo Good End
+|32-6  , CZU|`&  ---P`|Clear Upcoming Flag
 |32-35 , WZU|`\| ---C`|Tomo Good End
+|32-7  , NZU|`&  ---J`|Clear Upcoming Flag
 |32-39 , PZU|`\| ---L`|Tomo Good End
 
 ### Title 33: Lee Jane Route
