@@ -9,7 +9,7 @@
 |`lin_date`|`--A-`|25-32 <sup>OHZ</sup>|28-9  <sup>HGA</sup> **: C1** (S/\ <sup>NGA</sup>)
 |`lin_route_b`|`--L-`|28-48 <sup>PGA</sup>|33-15 <sup>LAU</sup></sup>
 
-## Mana Flags
+## Tomomi Flags
 
 |Name|Flag|Set|Used
 |:--|:-:|:--|:--
