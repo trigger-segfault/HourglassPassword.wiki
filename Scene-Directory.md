@@ -16,6 +16,8 @@ Scene IDs are valid between **ZZZ** and **OAU**. Any ID after this will not be a
 
 ### Scene IDs Ending in Z
 
+Scene **24-8 <sup>CJZ</sup>** also contains Branching Scene **G/\\**.
+
 |**Z**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
 |**Z**| A/\ |21-6 |21-9 |21-13| C/\ |22-4 |23-2 |23-20
@@ -56,9 +58,11 @@ Scene IDs are valid between **ZZZ** and **OAU**. Any ID after this will not be a
 
 ### Scene IDs Ending in A
 
-**Note:** Scene **❌ (TZA)** is bugged and may crash the game.
+Scene **❌ <sup>TZA</sup>** is bugged and may crash the game.
 
-**Note:** Scene **28-32 (CCA)** is not normally reachable, and is likely a duplicate of **28-31 (ECA)**.
+Scene **28-19 <sup>ACA</sup>** also contains Branching Scene **R/\\**.
+
+Scene **28-32 <sup>CCA</sup>** is not normally reachable, and is likely a duplicate of **28-31 <sup>ECA</sup>**.
 
 |**A**|**Z**|**A**|**U**|**E**|**C**|**G**|**W**|**J**
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:
