@@ -17,9 +17,9 @@
 |Scene|ID     |Description
 |:---:|:-----:|:----------
 |29-16|**JWA**|Kaho Route
-|29-??|**???**|Kaho Afterstory
+|29-52|**ZHA**|Kaho Afterstory
 |30-16|**AHA**|Ai Route
-|30-??|**???**|Ai Afterstory
+|30-50|**HPA**|Ai Afterstory
 |31-18|**NPA**|Mana Route
 |31-64|**XOA**|Mana Afterstory
 |32-15|**ZXA**|Tomomi Route
@@ -29,7 +29,7 @@
 
 ## Bad Ends
 
-**Note:** Scene IDs for **26-71 (XAU)** are not accepted by the Password Input Menu. You must jump to **26-47 (COZ)** or **26-58 ()** to reach the bad ending as the next scene.
+**Note:** Scene IDs for **26-71 <sup>XAU</sup>** are not accepted by the Password Input Menu. You must jump to 26-47 <sup>COZ</sup>** or **26-58 <sup>UXZ</sup>** to reach the bad ending as the next scene.
 
 |Scene|ID     |Description
 |:---:|:-----:|:----------
@@ -37,9 +37,9 @@
 |24-16|**ZLZ**|Bad End: Common #2
 |26-71|***XAU***|Bad End: Common #3
 |26-55|**XOZ**|Bad End: Common #4
-|33-15|**LAU**|Bad End: Common #5
-|29-38|**???**|Bad End: Kaho #1
-|29-48|**???**|Bad End: Kaho #1
+|33-10|**HAU**|Bad End: Common #5
+|29-38|**ZLA**|Bad End: Kaho #1
+|29-48|**OLA**|Bad End: Kaho #1
 |30-39|**ONA**|Bad End: Ai #1
 |30-47|**JPA**|Bad End: Ai #2
 |31-51|**ZOA**|Bad End: Mana
