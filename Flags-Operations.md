@@ -116,6 +116,10 @@ Choices and Scenes are denoted as Title-Chapter
 
 |Scene      |Flag Op  |Reason
 |:----------|:-------:|:-----
+|29-7  , ELA|`&  LJUZ`|Clear Upcoming Flag and Fix Propagating X Glitch
+|29-41 , CLA|`\| -L--`|Kaho True End
+|29-8  , JLA|`&  --T-`|Clear Upcoming Flag
+|29-46 , GLA|`\| --U-`|Kaho True End
 
 ### Title 30: Ai Route
 
@@ -126,18 +130,18 @@ Choices and Scenes are denoted as Title-Chapter
 |Scene      |Flag Op  |Reason
 |:----------|:-------:|:-----
 |31-2  , RPA|`&  -T--`|Clear Upcoming Flag
-|31-22 , TPA|`\| -U--`|Mana Good End
+|31-22 , TPA|`\| -U--`|Mana True End
 |31-6  , ATA|`&  -P--`|Clear Upcoming Flag
-|31-41 , ETA|`\| -C--`|Mana Good End
+|31-41 , ETA|`\| -C--`|Mana True End
 
 ### Title 32: Tomomi Route
 
 |Scene      |Flag Op  |Reason
 |:----------|:-------:|:-----
 |32-4  , HXA|`&  ---O`|Clear Upcoming Flag
-|32-24 , PXA|`\| ---A`|Tomo Good End
+|32-24 , PXA|`\| ---A`|Tomo True End
 |32-5  , XXA|`&  ---T`|Clear Upcoming Flag
-|32-31 , AZU|`\| ---U`|Tomo Good End
+|32-31 , AZU|`\| ---U`|Tomo True End
 |32-6  , CZU|`&  ---P`|Clear Upcoming Flag
 |32-35 , WZU|`\| ---C`|Tomo Good End
 |32-7  , NZU|`&  ---J`|Clear Upcoming Flag
