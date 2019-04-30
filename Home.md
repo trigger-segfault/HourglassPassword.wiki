@@ -9,7 +9,7 @@
 Details about how a game state password is structured and how the game handles them. Also includes EXTRA Passwords used to access galleries.
 
 * **[[Password Structure]]**
-* **[[Password Input Glitch]]**
+* **[[Password Input Glitches]]**
 * **[[Extra Passwords]]** <sup>⚠️</sup>
 
 #### Game Flags
