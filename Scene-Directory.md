@@ -10,8 +10,6 @@ Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the disp
 
 If you notice that a Title-Chapter is skipped and not present in the list, it's likely because an earlier Title-Chapter contains this Chapter two. When this happens, both Title-Chapters share the same Scene ID. So far up to 3 Chapters have been observed in a single Scene ID. **TODO:** List all of these Scenes.
 
-**Scene IDs Remaining:** 18
-
 #### Range
 
 Scene IDs are valid between **ZZZ** and **OAU**. Any ID after this will not be accepted by the Password Input Menu.
