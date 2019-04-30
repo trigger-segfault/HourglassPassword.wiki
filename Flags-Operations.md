@@ -1,6 +1,4 @@
-Flags are denoted by the last 4 letters in a password. `-` means this letter is not affected.
-
-Choices and Scenes are denoted as Title-Chapter
+Flags are denoted by the last 4 letters in a password. `-` means this letter is not affected by the operation.
 
 ## Flags Reference
 
