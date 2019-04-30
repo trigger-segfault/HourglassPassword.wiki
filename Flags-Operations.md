@@ -18,7 +18,7 @@ Choices and Scenes are denoted as Title-Chapter
 ### Title 21<!--: : Introduction-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |21-18 , ZZZ|`&  ZZZZ`|Clear All Flags
 |21-30 , UAZ|`\| A---`|Lee Jane Route
 |21-37 , HAZ|`\| W---`|Tomomi will complain about call on 27-29 instead of 27-30
@@ -35,7 +35,7 @@ Choices and Scenes are denoted as Title-Chapter
 ### Title 22<!--: : Meeting Mana-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |22-2  , CCZ|`&  PJRA`|Clear Tomo & Upcoming Flags
 |22-11 , LCZ|`\| ---U`|Ai Reward: Dinner
 |22-12 , HCZ|`\| ---C`|Ai Reward: Clean Room
@@ -45,7 +45,7 @@ Choices and Scenes are denoted as Title-Chapter
 ### Title 23<!--: : Date with Kaho-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |23-14 , LWZ|`\| --C-`|Kaho Date Redo
 |23-5  , PWZ|`&  --EO`|Clear Redo and Upcoming Flags
 |23-18 , TWZ|`\| --L-`|Kaho Food: Spaghetti
@@ -54,7 +54,7 @@ Choices and Scenes are denoted as Title-Chapter
 ### Title 24<!--: : Kaho Confession-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |24-11 , NJZ|`\| -L--`|Ask Ai for Love Letter Help ???
 |24-15 , XJZ|`\| --C-`|Kaho Confession Redo
 |24-5  , ELZ|`&  P--O`|Clear Love Letter and Upcoming Flags
@@ -63,7 +63,7 @@ Choices and Scenes are denoted as Title-Chapter
 ### Title 25<!--: Lee Jane, Ai, and Mana-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |25-13 , LLZ|`&  --P-`|Clear Redo/Upcoming Flag
 |25-21 , EHZ|`\| --C-`|Lee Jane Route
 |25-6  , RHZ|`&  OTO-`|Clear Early Lee Jane/Upcoming Flags
@@ -81,7 +81,7 @@ Choices and Scenes are denoted as Title-Chapter
 ## Title 26<!--: Diving Competition-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |26-2  , ARZ|`&  -ATT`<br>`\| ---C`|Clear Mana Flags<br>Clock Broken Flag
 |26-27 , NRZ|`&  ---H`|Clock Fixed (Negative flag)
 |26-5  , TRZ|`&  ---J`|Clear Upcoming Flag
@@ -90,12 +90,12 @@ Choices and Scenes are denoted as Title-Chapter
 ## Title 27<!--: Helping Tomo-chan-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 
 ## Title 28<!--: Make a Decision-->
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |28-2  , UEA|`&  R--O`|Clear Love Letter Choice/Upcoming Flags
 |28-17 , EEA|`\| ---A`|Kaho Route
 |28-19 , WEA|`\| A---`|Ai Route
@@ -115,17 +115,17 @@ Choices and Scenes are denoted as Title-Chapter
 ### Title 29: Kaho Route
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 
 ### Title 30: Ai Route
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 
 ### Title 31: Mana Route
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |31-2  , RPA|`&  -T--`|Clear Upcoming Flag
 |31-22 , TPA|`\| -U--`|Mana Good End
 |31-6  , ATA|`&  -P--`|Clear Upcoming Flag
@@ -134,7 +134,7 @@ Choices and Scenes are denoted as Title-Chapter
 ### Title 32: Tomomi Route
 
 |Scene      |Flag Op  |Reason
-|:---------:|:-------:|:-----
+|:----------|:-------:|:-----
 |32-24 , PXA|`\| ---A`|Tomo Good End
 |32-31 , AZU|`\| ---U`|Tomo Good End
 |32-35 , WZU|`\| ---C`|Tomo Good End
