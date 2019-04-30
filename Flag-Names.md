@@ -13,7 +13,7 @@
 
 |Name|Flag|Set|Used
 |:--|:-:|:--|:--
-|`tomo_answer_call`|`U---`|21-37 <sup>HAZ</sup>|27-28 <sup>JLA</sup> (P/\ <sup>LAA</sup>)
+|`tomo_answered`|`U---`|21-37 <sup>HAZ</sup>|27-28 <sup>JLA</sup> (P/\ <sup>LAA</sup>)
 |`tomo_route_a`|`C---`|21-37 <sup>HAZ</sup>|21-65 <sup>OEZ</sup> (C/\ <sup>ZCZ</sup>)
 |`tomo_route_b`|`-L--`|21-57 <sup>CEZ</sup>|21-65 <sup>OEZ</sup> (C/\ <sup>ZCZ</sup>)
 |`tomo_route_c`|`--A-`|21-60 <sup>LEZ</sup>|21-65 <sup>OEZ</sup> (C/\ <sup>ZCZ</sup>)
