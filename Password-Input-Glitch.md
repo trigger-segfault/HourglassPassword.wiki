@@ -37,7 +37,7 @@ In these examples, we set all garbage letters to **Z** along with the Garbage Ch
 
 *Random* is not a real example taken from the game. The Scene ID is set past the highest Scene ID in the game to avoid creating a valid password.
 
-# Propagating X<sup>4/8</sup> Input (Invalid X<sup>4</sup>)
+# Propagating X Input (Invalid X<sup>4</sup>)
 
 When inputting a password, every time you set the 4th letter **C<sup>4</sup>** or last letter **F<sup>8</sup>** of your password to **X**, the previous 3 letters will all be overwritten with **X** as well.
 
