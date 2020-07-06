@@ -4,7 +4,7 @@ The labels below are the order of appearance for each letter at the beginning of
 |:-----:|:-----:
 |**1st**|Title-Chapter
 
-Title-Chapters displayed as Scene IDs, are valid Scene IDs that jump to the displayed Scene ID. They are likely never encountered in-game, but are accepted as valid input.
+Title-Chapters cells containing a Scene ID, are valid password Scene IDs that jump to the enclosed Scene ID's Title-Chapter. They are likely never encountered in-game, but are accepted as valid input.
 
 **A/\\** Identifies a branching Scene ID. This Scene ID will automatically jump to another Scene ID, based on your input flags. This is likely used internally during gameplay to handle flag conditions.
 
