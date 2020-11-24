@@ -9,7 +9,97 @@
 
 ## Password Input
 
+|Title|Usage|
+| 2|Save Password (Slot 1)|
+| 2|Save Password (Slot 1)|
+| 2|Save Password (Slot 1)|
+| 2|Save Password (Slot 1)|
+| 2|Save Password (Slot 1)|
+| 2|Save Password (Slot 1)|
+|10|Save Password Result
+|35|Extra Password (Slot 1)|
+|36|Extra Password (Slot 2)|
+|37|Extra Password (Slot 3)|
+|38|Extra Password (Slot 4)|
+|39|Extra Password (Slot 5)|
+|40|Extra Password (Slot 6)|
+|41|Extra Password (Slot 7)|
+|42|Extra Password (Slot 8)|
+|43|Extra Password Result
+
 |Location|Usage|
 |:-------|:----|
 |Titles: 2-9, Chapters: 2-27|slot: 1-8, letter: Z-A|
 |Title: 10, Chapter: 2|"A password is inputted again" (invalid password)|
+
+Title 35 Chapter 47|Extra Input (slot 1, letter Z)
+Title 36 Chapter 53|Extra Input (slot 1, letter Z)
+
+## Extra Input Slot 1
+
+Title: 35, Chapters: 28-53 (unordered)
+
+|L|Ch|
+|-|-|
+|A|28|
+|B|29|
+|C|30|
+|I|31|
+|J|32|
+|K|33|
+|L|34|
+|Q|35|
+|R|36|
+|T|37|
+|S|38|
+|D|39|
+|E|40|
+|F|41|
+|G|42|
+|H|43|
+|U|44|
+|V|45|
+|X|46|
+|Z|47|
+|Y|48|
+|M|49|
+|N|50|
+|O|51|
+|P|52|
+|W|53|
+
+Title: 36, Chapters: 28-53
+
+|L|Ch|
+|-|-|
+|A|28|
+|B|29|
+|C|30|
+|D|31|
+|E|32|
+|F|33|
+|G|34|
+|H|35|
+|I|36|
+|J|37|
+|K|38|
+|L|39|
+|M|40|
+|N|41|
+|O|42|
+|P|43|
+|Q|44|
+|R|45|
+|S|46|
+|T|47|
+|U|48|
+|V|49|
+|W|50|
+|X|51|
+|Y|52|
+|Z|53|
+
+Slot 8
+
+Title: 42, Chapter 52 = Z
+
