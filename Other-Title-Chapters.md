@@ -10,13 +10,41 @@
 ## Password Input
 
 |Title|Usage|
+|:----|:----|
+| 1|
 | 2|Save Password (Slot 1)|
-| 2|Save Password (Slot 1)|
-| 2|Save Password (Slot 1)|
-| 2|Save Password (Slot 1)|
-| 2|Save Password (Slot 1)|
-| 2|Save Password (Slot 1)|
-|10|Save Password Result
+| 3|Save Password (Slot 2)|
+| 4|Save Password (Slot 3)|
+| 5|Save Password (Slot 4)|
+| 6|Save Password (Slot 5)|
+| 7|Save Password (Slot 6)|
+| 8|Save Password (Slot 7)|
+| 9|Save Password (Slot 8)|
+|10|Save Password Result|
+|11|
+|12|
+|13|
+|14|
+|15|
+|16|
+|17|
+|18|
+|19|
+|20|
+|21|Story (Common)|
+|22|Story (Common)|
+|23|Story (Common)|
+|24|Story (Common)|
+|25|Story (Common)|
+|26|Story (Common)|
+|27|Story (Common)|
+|28|Story (Common)|
+|29|Story (Kaho)|
+|30|Story (Ai)|
+|31|Story (Mana)|
+|32|Story (Tomomi)|
+|33|Story (Lee Jane)|
+|34|
 |35|Extra Password (Slot 1)|
 |36|Extra Password (Slot 2)|
 |37|Extra Password (Slot 3)|
@@ -25,7 +53,17 @@
 |40|Extra Password (Slot 6)|
 |41|Extra Password (Slot 7)|
 |42|Extra Password (Slot 8)|
-|43|Extra Password Result
+|43|Extra Password Result|
+|44|CG Gallery (Ai)|
+|45|CG Gallery (Mana)|
+|46|CG Gallery (Tomomi)|
+|47|CG Gallery (Lee Jane)|
+|48|CG Gallery (Kaho)|
+|49|
+|50|Music Gallery|
+|51|
+|52|Configuration Menu|
+|53|
 
 |Location|Usage|
 |:-------|:----|
