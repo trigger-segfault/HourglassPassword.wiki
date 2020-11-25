@@ -1,5 +1,7 @@
 # Decompiled PGC
 
+> *🚧 This page is a work in progress*
+
 The PGC programs for Hourglass of Summer can be decompiled using [ldo/dvdauthor](https://github.com/ldo/dvdauthor)'s `dvdunauthor.exe` tool.
 
 ## Global Variables
