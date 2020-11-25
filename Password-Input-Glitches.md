@@ -40,7 +40,7 @@ First move the password cursor to the 8th slot then enter **X**, then move it to
 
 # Password Navigation Crash
 
-The Password Navigation Crash is a subglitch directly associated with the [[Propagating X Input|Password Input Glitches#propagating-x-input-invalid-x]] glitch. If you enter in [[Garbage Letters|Password Structure#garbage-letters]] (B, D, F, I, K, M, Q, S, V, Y) for any of the 3 letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, then when you try to navigate the password cursor back to the that letter slot, the game will crash.
+The Password Navigation Crash is a subglitch directly associated with the [[Propagating X Input|Password Input Glitches#propagating-x-input-invalid-x]] glitch. If you enter in [[Garbage Letters|Password Structure#garbage-letters]] (B, D, F, I, K, M, Q, S, V, Y) for any of the 3 letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, then when you try to navigate the password cursor back to that letter slot, the game will crash.
 
 ### Workaround
 
@@ -61,8 +61,8 @@ Here are passwords to jump to either of these scenes. The last four letters do n
 |26-47|`COZZZZZZ`
 |26-58|`UXZZZZZZ`
 
-# TUA Scene ID Crash
+# TZA Scene ID Crash
 
-The Scene ID **TUA <sup>(TUG, TUH, TUT)</sup>** is accepted as a valid password Scene ID, but the moment you press **OK** with this Scene ID in place (and the rest of the password is valid), the game will crash. This Scene ID likely does not have anything assigned to it, and thus the game fails to handle it properly.
+The Scene ID **TZA <sup>(TZG, TZH, TZT)</sup>** is accepted as a valid password Scene ID, but the moment you press **OK** with this Scene ID in place (and the rest of the password is valid), the game will crash. This Scene ID likely does not have anything assigned to it, and thus the game fails to handle it properly.
 
 There is no solution, nor is there a need for one, just don't accidentally enter in this for the first 3 letters of your password.
