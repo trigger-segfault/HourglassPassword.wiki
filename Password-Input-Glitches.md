@@ -1,5 +1,7 @@
 # Propagating X Input <sup>(Invalid X)</sup>
 
+> **Note:** This bug is associated with PowerDVD. When testing in other less-functional players, X input works as expected.
+
 When inputting a password, every time you set the 4th letter **C<sup>4</sup>** or last letter **F<sup>8</sup>** of your password to **X**, the previous 3 letters will all be overwritten with **X** as well.
 
 The **X<sup>4</sup>** position will cause headaches for anyone trying to access the early scenes at the beginning of the game as this will make the Scene ID invalid and the password unusable without replacing the first 3 letters. On the other hand, **X<sup>8</sup>** seems to be taken care of by how the game clears its flags, this bug should only be an issue if you are manipulating the passwords yourself.
@@ -39,6 +41,8 @@ Here are some examples of passwords that have their second and fourth letter cha
 First move the password cursor to the 8th slot then enter **X**, then move it to the first slot and enter in the rest of the password.
 
 # Password Navigation Crash
+
+> **Note:** This bug is associated with PowerDVD, and its parent glitch.
 
 The Password Navigation Crash is a subglitch directly associated with the [[Propagating X Input|Password Input Glitches#propagating-x-input-invalid-x]] glitch. If you enter in [[Garbage Letters|Password Structure#garbage-letters]] (B, D, F, I, K, M, Q, S, V, Y) for any of the 3 letters before inputting **X<sup>4</sup>** or **X<sup>8</sup>**, then when you try to navigate the password cursor back to that letter slot, the game will crash.
 
