@@ -10,19 +10,19 @@ A global variable is the size of a 16-bit integer.
 
 |Var |Usage|
 |:---|:----|
-|`g0`|*local*|
-|`g1`|
-|`g2`|
+|`g0`|*(local variable)*|
+|`g1`|*(local variable)*|
+|`g2`|**Configuration:** Button Value|
 |`g3`|
 |`g4`|
 |`g5`|
 |`g6`|
-|`g7`|
-|`g8`|
-|`g9`|
-|`g10`|
-|`g11`|
-|`g12`|
-|`g13`|
-|`g14`|Flags <sup>(LE)</sup>|
-|`g15`|Scene ID <sup>(LE)</sup>|
+|`g7`|**Password Input:** Slot <sup>(1-8)</sup>|
+|`g8`|**Password Input:** Button Value|
+|`g9`|**Password Input:** Digit <sup>(0-25)</sup>|
+|`g10`|Password Input: Garbage Flags <sup>(0-255)</sup>|
+|`g11`|*(unused)*|
+|`g12`|Password Bytes 4-7|
+|`g13`|Password Bytes 0-3|
+|`g14`|**Story:** Flags|
+|`g15`|**Story:** Scene ID|
