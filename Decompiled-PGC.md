@@ -29,6 +29,29 @@ A global variable is the size of a 16-bit integer.
 |`g14`|**Story:** Flags|
 |`g15`|**Story:** Scene ID|
 
+## Titlesets
+
+|Set|Title|Usage|
+|:--|:----|:----|
+| 1|Title 1-10|Save Password Input|
+| 2|Title 11-20|Current Password View|
+| 3|Title 21|Story (Common)|
+| 4|Title 22|Story (Common)|
+| 5|Title 23|Story (Common)|
+| 6|Title 24|Story (Common)|
+| 7|Title 25|Story (Common)|
+| 8|Title 26|Story (Common)|
+| 9|Title 27|Story (Common)|
+|10|Title 28|Story (Common)|
+|11|Title 29|Story (Kaho)|
+|12|Title 30|Story (Ai)|
+|13|Title 31|Story (Mana)|
+|14|Title 32|Story (Tomomi)|
+|15|Title 33|Story (Lee Jane)|
+|16|Title 34-51|Extras Gallery & Password Input|
+|17|Title 52|Configuration Menu|
+|18|Title 53| |
+
 ## See also
 
 ### External links
