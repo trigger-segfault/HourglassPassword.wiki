@@ -26,3 +26,12 @@ A global variable is the size of a 16-bit integer.
 |`g13`|Password Bytes 0-3|
 |`g14`|**Story:** Flags|
 |`g15`|**Story:** Scene ID|
+
+## See also
+
+### External links
+
+* [ldo/dvdauthor](https://github.com/ldo/dvdauthor)
+* [DVD-Video Information (stnsoft)](http://stnsoft.com/DVD/index.html)
+* [DVD-Video Information (SourceForge)](http://dvd.sourceforge.net/dvdinfo/index.html)
+* [DVD Standard (Dave Marshall)](https://users.cs.cf.ac.uk/Dave.Marshall/Multimedia/node130.html)
