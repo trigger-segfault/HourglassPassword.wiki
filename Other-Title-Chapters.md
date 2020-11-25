@@ -20,7 +20,7 @@
 | 7|Save Password (Slot 6)|
 | 8|Save Password (Slot 7)|
 | 9|Save Password (Slot 8)|
-|10|Save Password Result|
+|10|Save Password Handler|
 |11|
 |12|
 |13|
@@ -53,7 +53,7 @@
 |40|Extra Password (Slot 6)|
 |41|Extra Password (Slot 7)|
 |42|Extra Password (Slot 8)|
-|43|Extra Password Result|
+|43|Extra Password Handler|
 |44|CG Gallery (Ai)|
 |45|CG Gallery (Mana)|
 |46|CG Gallery (Tomomi)|
