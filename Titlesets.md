@@ -6,7 +6,7 @@ A breakdown of every vmgm/titleset PGC entry.
 
 
 ### Titleset 1/18
-*Game Password Input*
+*Story: Password Input (Titles 1-10)*
 
 |VOB            |Pgc    |Tt-Ch |Usage|
 |:--------------|:------|:-----|:----|
@@ -40,7 +40,7 @@ A breakdown of every vmgm/titleset PGC entry.
 ***
 ### Titleset 2/18
 
-*Game Password View*
+*Story: Password View (Titles 11-20)*
 
 |VOB            |Pgc    |Tt-Ch  |Usage|
 |:--------------|:------|:------|:----|
@@ -215,8 +215,24 @@ A breakdown of every vmgm/titleset PGC entry.
 
 *Configuration Menu: from Title Screen (Title 52)*
 
+|VOB            |Pgc  |Tt-Ch|Usage|
+|:--------------|:----|:----|:----|
+|`17t_001`      |17-1 |53-1 |Open Title Configuration Menu logic|
+|               |17-2 |     |Change Subtitle logic|
+|`17t_002`      |17-3 |53-2 |Set to "No Subtitle" Configuration Menu|
+|`17t_003`      |17-4 |53-3 |Set to "English" Configuration Menu|
+|`17t_004`      |17-5 |53-4 |Set to "Japanese" Configuration Menu|
+
+
 ***
 ### Titleset 18/18
 
 *Configuration Menu: from Pause Screen (Title 53)*
 
+|VOB            |Pgc  |Tt-Ch|Usage|
+|:--------------|:----|:----|:----|
+|`18t_001`      |18-1 |53-1 |Open Pause Configuration Menu logic|
+|               |18-2 |     |Change Subtitle logic|
+|`18t_002`      |18-3 |53-2 |Set to "No Subtitle" Configuration Menu|
+|`18t_003`      |18-4 |53-3 |Set to "English" Configuration Menu|
+|`18t_004`      |18-5 |53-4 |Set to "Japanese" Configuration Menu|
