@@ -1,0 +1,222 @@
+# Titlesets
+
+> *🚧 This page is a work in progress*
+
+A breakdown of every vmgm/titleset PGC entry.
+
+
+### Titleset 1/18
+*Game Password Input*
+
+|VOB            |Pgc    |Tt-Ch |Usage|
+|:--------------|:------|:-----|:----|
+|`01t_209`      |1      |1-1   |Password Input: open logic?|
+|`01t_209`      |2      |2-1   |Password Input: letter[1] logic|
+|`01t_026`~`001`|3~28   |2-2~27|Password Input: letter[1] `[Z-A]-------`|
+|`01t_209`      |29     |3-1   |Password Input: letter[2] logic|
+|`01t_052`~`027`|30~55  |3-2~27|Password Input: letter[2] `-[Z-A]------`|
+|`01t_209`      |56     |4-1   |Password Input: letter[3] logic|
+|`01t_078`~`053`|57~82  |4-2~27|Password Input: letter[3] `--[Z-A]-----`|
+|`01t_209`      |83     |5-1   |Password Input: letter[4] logic|
+|`01t_104`~`079`|84~109 |5-2~27|Password Input: letter[4] `---[Z-A]----`|
+|`01t_209`      |110    |6-1   |Password Input: letter[5] logic|
+|`01t_130`~`105`|111~136|6-2~27|Password Input: letter[5] `----[Z-A]---`|
+|`01t_209`      |137    |7-1   |Password Input: letter[6] logic|
+|`01t_156`~`131`|138~163|7-2~27|Password Input: letter[6] `-----[Z-A]--`|
+|`01t_209`      |164    |8-1   |Password Input: letter[7] logic|
+|`01t_182`~`157`|165~190|8-2~27|Password Input: letter[7] `------[Z-A]-`|
+|`01t_209`      |191    |9-1   |Password Input: letter[8] logic|
+|`01t_208`~`183`|192~217|9-2~27|Password Input: letter[8] `-------[Z-A]`|
+|`01t_209`      |218    |10-1  |Password Input: handle logic?|
+|               |219~221|      |Password Input: handle logic?|
+|`01t_209`      |222    |10-2  |Password Input: handle logic?|
+|               |223~231|      |Password Input: handle logic?|
+|`01t_209`      |232    |10-3  |Password Input: handle logic?|
+|`01t_210`      |233    |10-4  |Password Input: handle logic?|
+|`01t_209`      |234    |10-5  |Password Input: handle logic?|
+|               |235~243|      |Password Input: handle logic?|
+
+
+***
+### Titleset 2/18
+
+*Game Password View*
+
+|VOB            |Pgc    |Tt-Ch  |Usage|
+|:--------------|:------|:------|:----|
+|`02t_209`      |1      |11-1   |Password View: open logic?|
+|`02t_209`      |2      |12-1   |Password View: letter[1] logic|
+|`02t_001`~`026`|3~28   |12-2~27|Password View: letter[1] `[A-Z]-------`|
+|`02t_209`      |29     |13-1   |Password View: letter[2] logic|
+|`02t_027`~`052`|30~55  |13-2~27|Password View: letter[2] `-[A-Z]------`|
+|`02t_209`      |56     |14-1   |Password View: letter[3] logic|
+|`02t_053`~`078`|57~82  |14-2~27|Password View: letter[3] `--[A-Z]-----`|
+|`02t_209`      |83     |15-1   |Password View: letter[4] logic|
+|`02t_079`~`104`|84~109 |15-2~27|Password View: letter[4] `---[A-Z]----`|
+|`02t_209`      |110    |16-1   |Password View: letter[5] logic|
+|`02t_105`~`130`|111~136|16-2~27|Password View: letter[5] `----[A-Z]---`|
+|`02t_209`      |137    |17-1   |Password View: letter[6] logic|
+|`02t_131`~`156`|138~163|17-2~27|Password View: letter[6] `-----[A-Z]--`|
+|`02t_209`      |164    |18-1   |Password View: letter[7] logic|
+|`02t_157`~`182`|165~190|18-2~27|Password View: letter[7] `------[A-Z]-`|
+|`02t_209`      |191    |19-1   |Password View: letter[8] logic|
+|`02t_183`~`208`|192~217|19-2~27|Password View: letter[8] `-------[A-Z]`|
+|`02t_209`      |218    |20-1   |Password View: handle logic?|
+
+
+***
+### Titleset 3/18
+
+*Common Route: 1/8 (Title 21)*
+
+|VOB            |Pgc |Next|Tt-Ch   |Usage|
+|:--------------|:---|:---|:-------|:----|
+|`03m_001`      |root|    |21-root |Pause Menu (Title 21)|
+| | | | | |
+|`03t_015`      |1   |    |21-1    |BRANCH logic 1/3|
+|`03t_016`      |2   |3   |21-18   |Story   1/?|
+|`03t_001`      |3   |    |21-2    |Choice  1/16 <!--"Wait", "Go ahead"-->|
+|`03t_017`      |4   |6   |21-19   |Story   2/?|
+|`03t_018`      |5   |6   |21-20   |Story   3/?|
+|`03t_019`      |6   |7   |21-21   |Story   4/?|
+|`03t_002`      |7   |    |21-3    |Choice  2/16 <!--"She probably doesn't have a boyfriend......", "She's probably cute if she took off her glasses"-->|
+|`03t_020`      |8   |10  |21-22   |Story   5/?|
+|`03t_021`      |9   |10  |21-23   |Story   6/?|
+|`03t_022`      |10  |11  |21-24   |Story   7/?|
+|`03t_003`      |11  |    |21-4    |Choice  3/16 <!--"Run into in the hallway", "Giver a bouqet of flowers"-->|
+|`03t_023`      |12  |14  |21-25   |Story   8/?|
+|`03t_024`      |13  |14  |21-26   |Story   9/?|
+|`03t_025`      |14  |15  |21-27   |Story  10/?|
+|`03t_004`      |15  |    |21-5    |Choice  4/16 <!--"Find out identity", "Run away"-->|
+|`03t_026`      |16  |17  |21-28   |Story  11/?|
+|`03t_005`      |17  |    |21-6    |Choice  5/16 <!--"Find and complain", "......go home"-->|
+|`03t_027`      |18  |21  |21-29   |Story  12/?|
+|`03t_028`      |19  |21  |21-30   |Story  13/?|
+|`03t_029`      |20  |21  |21-31   |Story  14/?|
+|`03t_030`      |21  |22  |21-32   |Story  15/?|
+|`03t_031`,`032`|22  |23  |21-33,34|Story  16/?|
+|`03t_033`      |23  |24  |21-35   |Story  17/?|
+|`03t_034`      |24  |25  |21-36   |Story  18/?|
+|`03t_006`      |25  |    |21-7    |Choice  6/16 <!--"Pick it up", "Ignore it"-->|
+|`03t_035`      |26  |32  |21-37   |Story  19/?|
+|`03t_036`      |27  |28  |21-38   |Story  20/?|
+|`03t_007`      |28  |    |21-8    |Choice  7/16 <!--"Song from a television hero show", "Newest pop", "hit from movie"-->|
+|`03t_037`      |29  |32  |21-39   |Story  21/?|
+|`03t_038`      |30  |32  |21-40   |Story  22/?|
+|`03t_039`      |31  |32  |21-41   |Story  23/?|
+|`03t_040`      |32  |33  |21-42   |Story  24/?|
+|`03t_008`      |33  |    |21-9    |Choice  8/16 <!--"Capture and complain!", "Creepy, so run away"-->|
+|`03t_041`      |34  |36  |21-43   |Story  25/?|
+|`03t_042`      |35  |36  |21-44   |Story  26/?|
+|`03t_043`      |36  |37  |21-45   |Story  27/?|
+|`03t_044`      |37  |38  |21-46   |Story  28/?|
+|`03t_009`      |38  |    |21-10   |Choice  9/16 <!--"Talk to Ai", "Talk to Takeshi"-->|
+|`03t_045`      |39  |41  |21-47   |Story  29/?|
+|`03t_046`      |40  |41  |21-48   |Story  30/?|
+|`03t_047`      |41  |42  |21-49   |Story  31/?|
+|`03t_010`      |42  |    |21-11   |Choice 10/16 <!--"Have fun", "Do your best", "I'll talk to Tomo-chan for you"-->|
+|`03t_048`      |43  |46  |21-50   |Story  32/?|
+|`03t_049`      |44  |46  |21-51   |Story  33/?|
+|`03t_050`      |45  |46  |21-52   |Story  34/?|
+|`03t_011`      |46  |    |21-12   |Choice 11/16 <!--"Join the captain's meeting", "Make Takeshi go and head over to Tomomi's"-->|
+|`03t_051`      |47  |49  |21-53   |Story  35/?|
+|`03t_052`      |48  |49  |21-54   |Story  36/?|
+|`03t_012`      |49  |    |21-13   |Choice 12/16 <!--"Talk as if a friend's experience", "Don't talk because it is unbelievable", "Seriously aske for her help"-->|
+|               |50  |    |        |BRANCH logic 2/3|
+|`03t_053`      |51  |54  |21-55   |Story  37/?|
+|`03t_054`      |52  |54  |21-56   |Story  38/?|
+|`03t_055`      |53  |54  |21-57   |Story  39/?|
+|`03t_056`      |54  |55  |21-58   |Story  40/?|
+|`03t_057`      |55  |56  |21-59   |Story  41/?|
+|`03t_013`      |56  |    |21-14   |Choice 13/16 <!--"Perfer older person", "Perfer younger person", "Perfer same age"-->|
+|`03t_058`      |57  |60  |21-60   |Story  42/?|
+|`03t_059`      |58  |60  |21-61   |Story  43/?|
+|`03t_060`      |59  |60  |21-62   |Story  44/?|
+|`03t_061`      |60  |61  |21-63   |Story  45/?|
+|`03t_014`      |61  |    |21-15   |Choice 14/16 <!--"To become Kaho's boyfriend", "To save Tomomi", "For my own future"-->|
+|`03t_062`      |62  |65  |21-64   |Story  46/?|
+|`03t_063`      |63  |65  |21-65   |Story  47/?|
+|`03t_064`      |64  |65  |21-66   |Story  48/?|
+|               |65  |    |        |BRANCH logic 3/3|
+|`03t_065`      |66  |69  |21-67   |Story  49/?|
+|`03t_066`      |67  |70  |21-68   |Story  50/?|
+|               |68  |    |        |NAV logic|
+|`03t_015`      |69  |    |21-16   |END logic 1/2 <!--Goto Tomomi Route 32 (vmgm menu 15)-->|
+|`03t_015`      |70  |    |21-17   |END logic 2/2 <!--Goto Common Route 22 (vmgm menu 5)-->|
+
+
+***
+### Titleset 4/18
+
+*Common Route: 2/8 (Title 22)*
+
+***
+### Titleset 5/18
+
+*Common Route: 3/8 (Title 23)*
+
+***
+### Titleset 6/18
+
+*Common Route: 4/8 (Title 24)*
+
+***
+### Titleset 7/18
+
+*Common Route: 5/8 (Title 25)*
+
+***
+### Titleset 8/18
+
+*Common Route: 6/8 (Title 26)*
+
+***
+### Titleset 9/18
+
+*Common Route: 7/8 (Title 27)*
+
+***
+### Titleset 10/18
+
+*Common Route: 8/8 (Title 28)*
+
+***
+### Titleset 11/18
+
+*Heroine Route: Kaho (Title 29)*
+
+***
+### Titleset 12/18
+
+*Heroine Route: Ai (Title 30)*
+
+***
+### Titleset 13/18
+
+*Heroine Route: Mana (Title 31)*
+
+***
+### Titleset 14/18
+
+*Heroine Route: Tomomi (Title 32)*
+
+***
+### Titleset 15/18
+
+*Heroine Route: Lee Jane (Title 33)*
+
+***
+### Titleset 16/18
+
+*Extras: Gallery & Password Input (Titles 34-51)*
+
+***
+### Titleset 17/18
+
+*Configuration Menu: from Title Screen (Title 52)*
+
+***
+### Titleset 18/18
+
+*Configuration Menu: from Pause Screen (Title 53)*
+
