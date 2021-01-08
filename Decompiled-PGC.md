@@ -49,8 +49,8 @@ A global variable is the size of a 16-bit integer.
 |14|Title 32|Story (Tomomi)|
 |15|Title 33|Story (Lee Jane)|
 |16|Title 34-51|Extras Gallery & Password Input|
-|17|Title 52|Configuration Menu|
-|18|Title 53| |
+|17|Title 52|Title Configuration Menu|
+|18|Title 53|Pause Configuration Menu|
 
 ## See also
 
