@@ -217,11 +217,11 @@ A breakdown of every vmgm/titleset PGC entry.
 
 |VOB            |Pgc  |Tt-Ch|Usage|
 |:--------------|:----|:----|:----|
-|`17t_001`      |17-1 |53-1 |Open Title Configuration Menu logic|
+|`17t_001`      |17-1 |52-1 |Open Title Configuration Menu logic|
 |               |17-2 |     |Change Subtitle logic|
-|`17t_002`      |17-3 |53-2 |Set to "No Subtitle" Configuration Menu|
-|`17t_003`      |17-4 |53-3 |Set to "English" Configuration Menu|
-|`17t_004`      |17-5 |53-4 |Set to "Japanese" Configuration Menu|
+|`17t_002`      |17-3 |52-2 |Set to "Japanese" Configuration Menu|
+|`17t_003`      |17-4 |52-3 |Set to "English" Configuration Menu|
+|`17t_004`      |17-5 |52-4 |Set to "No Subtitle" Configuration Menu|
 
 
 ***
