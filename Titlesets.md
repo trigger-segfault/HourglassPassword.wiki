@@ -296,6 +296,48 @@ A breakdown of every vmgm/titleset PGC entry.
 
 *Extras: Gallery & Password Input (Titles 34-51)*
 
+*Unused Password Input letter displays hold the Story Password Input background (sky) instead of the EXTRA Password Input Background.*
+
+|VOB            |Pgc  |Tt-Ch  |Usage|
+|:--------------|:----|:------|:----|
+|`16t_209`      |1    |34-1   |Password Input: open logic?|
+|`16t_209`      |2    |35-1   |Password Input: letter[1] logic|
+|`16t_026`~`001`|3~28 |35-2~27|Password Input: letter[1] `[Z-A]-------` *(unused)*|
+|`16t_300`      |29   |35-28  |Password Input: letter[1] `A-------`|
+|`16t_301`      |30   |35-29  |Password Input: letter[1] `B-------`|
+|`16t_302`      |31   |35-30  |Password Input: letter[1] `C-------`|
+|`16t_303`      |32   |35-31  |Password Input: letter[1] `I-------`|
+|`16t_304`      |33   |35-32  |Password Input: letter[1] `J-------`|
+|`16t_305`      |34   |35-33  |Password Input: letter[1] `K-------`|
+|`16t_306`      |35   |35-34  |Password Input: letter[1] `L-------`|
+|`16t_307`      |36   |35-35  |Password Input: letter[1] `Q-------`|
+|`16t_308`      |37   |35-36  |Password Input: letter[1] `R-------`|
+|`16t_309`      |38   |35-37  |Password Input: letter[1] `T-------`|
+|`16t_310`      |39   |35-38  |Password Input: letter[1] `S-------`|
+|`16t_311`      |40   |35-39  |Password Input: letter[1] `D-------`|
+|`16t_312`      |41   |35-40  |Password Input: letter[1] `E-------`|
+|`16t_313`      |42   |35-41  |Password Input: letter[1] `F-------`|
+|`16t_314`      |43   |35-42  |Password Input: letter[1] `G-------`|
+|`16t_315`      |44   |35-43  |Password Input: letter[1] `H-------`|
+|`16t_316`      |45   |35-44  |Password Input: letter[1] `U-------`|
+|`16t_317`      |46   |35-45  |Password Input: letter[1] `V-------`|
+|`16t_318`      |47   |35-46  |Password Input: letter[1] `X-------`|
+|`16t_319`      |48   |35-47  |Password Input: letter[1] `Z-------`|
+|`16t_320`      |49   |35-48  |Password Input: letter[1] `Y-------`|
+|`16t_321`      |50   |35-49  |Password Input: letter[1] `M-------`|
+|`16t_322`      |51   |35-50  |Password Input: letter[1] `N-------`|
+|`16t_323`      |52   |35-51  |Password Input: letter[1] `O-------`|
+|`16t_324`      |53   |35-52  |Password Input: letter[1] `P-------`|
+|`16t_507`      |54   |35-53  |Password Input: letter[1] `W-------`|
+|`16t_209`      |55   |36-1   |Password Input: letter[2] logic|
+|`16t_052`~`027`|56~81|36-2~27|Password Input: letter[2] `-[Z-A]------` *(unused)*|
+|`16t_325`      |82   |36-28  |Password Input: letter[2] `-A------`|
+|`16t_326`      |83   |36-29  |Password Input: letter[2] `-B------`|
+|`16t_327`      |84   |36-30  |Password Input: letter[2] `-C------`|
+|`16t_328`      |83   |36-31  |Password Input: letter[2] `-D------`|
+|...|...|...|...|
+
+
 ***
 ### Titleset 17/18
 
@@ -303,13 +345,13 @@ A breakdown of every vmgm/titleset PGC entry.
 
 > [<img width="180" title="vob_17t_003.vob" src="https://i.imgur.com/OYHEqZq.png">](https://i.imgur.com/OYHEqZq.png)
 
-|VOB            |Pgc  |Tt-Ch|Usage|
-|:--------------|:----|:----|:----|
-|`17t_001`      |17-1 |52-1 |Open Title Configuration Menu logic|
-|               |17-2 |     |Change Subtitle logic|
-|`17t_002`      |17-3 |52-2 |Set to "Japanese" Configuration Menu|
-|`17t_003`      |17-4 |52-3 |Set to "English" Configuration Menu|
-|`17t_004`      |17-5 |52-4 |Set to "No Subtitle" Configuration Menu|
+|VOB            |Pgc |Tt-Ch|Usage|
+|:--------------|:---|:----|:----|
+|`17t_001`      |1   |52-1 |Open Title Configuration Menu logic|
+|               |2   |     |Change Subtitle logic|
+|`17t_002`      |3   |52-2 |Set to "Japanese" Configuration Menu|
+|`17t_003`      |4   |52-3 |Set to "English" Configuration Menu|
+|`17t_004`      |5   |52-4 |Set to "No Subtitle" Configuration Menu|
 
 
 ***
@@ -319,10 +361,10 @@ A breakdown of every vmgm/titleset PGC entry.
 
 > [<img width="180" title="vob_18t_003.vob" src="https://i.imgur.com/OYHEqZq.png">](https://i.imgur.com/OYHEqZq.png)
 
-|VOB            |Pgc  |Tt-Ch|Usage|
-|:--------------|:----|:----|:----|
-|`18t_001`      |18-1 |53-1 |Open Pause Configuration Menu logic|
-|               |18-2 |     |Change Subtitle logic|
-|`18t_002`      |18-3 |53-2 |Set to "No Subtitle" Configuration Menu|
-|`18t_003`      |18-4 |53-3 |Set to "English" Configuration Menu|
-|`18t_004`      |18-5 |53-4 |Set to "Japanese" Configuration Menu|
+|VOB            |Pgc |Tt-Ch|Usage|
+|:--------------|:---|:----|:----|
+|`18t_001`      |1   |53-1 |Open Pause Configuration Menu logic|
+|               |2   |     |Change Subtitle logic|
+|`18t_002`      |3   |53-2 |Set to "No Subtitle" Configuration Menu|
+|`18t_003`      |4   |53-3 |Set to "English" Configuration Menu|
+|`18t_004`      |5   |53-4 |Set to "Japanese" Configuration Menu|
