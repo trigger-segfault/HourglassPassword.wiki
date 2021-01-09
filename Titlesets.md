@@ -180,7 +180,7 @@ A breakdown of every vmgm/titleset PGC entry.
 |`03t_028`      |19  |21  |21-30   |Story  13/?|
 |`03t_029`      |20  |21  |21-31   |Story  14/?|
 |`03t_030`      |21  |22  |21-32   |Story  15/?|
-|`03t_031`,`032`|22  |23  |21-33,34|Story  16/?|Play into OP animation (`032`/ch34)|
+|`03t_031`,`032`|22  |23  |21-33,34|Story  16/?<br>Play into OP animation (vob032/ch34)|
 |`03t_033`      |23  |24  |21-35   |Story  17/?|
 |`03t_034`      |24  |25  |21-36   |Story  18/?|
 |`03t_006`      |25  |    |21-7    |Choice  6/16 <!--"Pick it up", "Ignore it"-->|
