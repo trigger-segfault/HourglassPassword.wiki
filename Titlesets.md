@@ -6,17 +6,92 @@ A breakdown of every vmgm/titleset PGC entry.
 
 ### VMGM
 
-> [<img width="180" title="vob_00m_007.vob" src="https://i.imgur.com/ezq0JxU.png">](https://i.imgur.com/ezq0JxU.png) [<img width="180" title="vob_00m_008.vob" src="https://i.imgur.com/UeKnxDX.png">](https://i.imgur.com/UeKnxDX.png) [<img width="180" title="vob_00m_009.vob" src="https://i.imgur.com/cemp57K.png">](https://i.imgur.com/cemp57K.png) [<img width="180" title="vob_00m_010.vob" src="https://i.imgur.com/PPPqV9X.png">](https://i.imgur.com/PPPqV9X.png) [<img width="180" title="vob_00m_011.vob" src="https://i.imgur.com/whyxCEX.png">](https://i.imgur.com/whyxCEX.png)
+> [<img width="180" title="vob_00m_006.vob @ 00:02.00" src="https://i.imgur.com/rcTOsWI.png">](https://i.imgur.com/rcTOsWI.png)
+> [<img width="180" title="vob_00m_006.vob @ 00:06.00" src="https://i.imgur.com/mK6Spky.png">](https://i.imgur.com/mK6Spky.png)
+> [<img width="180" title="vob_00m_039.vob @ 00:02.00" src="https://i.imgur.com/HjdBIuW.png">](https://i.imgur.com/HjdBIuW.png)
+> [<img width="180" title="vob_00m_012.vob @ 00:02.00" src="https://i.imgur.com/WOjot5g.png">](https://i.imgur.com/WOjot5g.png)
+> [<img width="180" title="vob_00m_040.vob @ 00:02.00" src="https://i.imgur.com/LAwkM7I.png">](https://i.imgur.com/LAwkM7I.png)
+
+
+> [<img width="180" title="vob_00m_007.vob" src="https://i.imgur.com/ezq0JxU.png">](https://i.imgur.com/ezq0JxU.png)
+> [<img width="180" title="vob_00m_008.vob" src="https://i.imgur.com/UeKnxDX.png">](https://i.imgur.com/UeKnxDX.png)
+> [<img width="180" title="vob_00m_009.vob" src="https://i.imgur.com/cemp57K.png">](https://i.imgur.com/cemp57K.png)
+> [<img width="180" title="vob_00m_010.vob" src="https://i.imgur.com/PPPqV9X.png">](https://i.imgur.com/PPPqV9X.png)
+> [<img width="180" title="vob_00m_011.vob" src="https://i.imgur.com/whyxCEX.png">](https://i.imgur.com/whyxCEX.png)
+> 
+> [<img width="180" title="vob_00m_005.vob" src="https://i.imgur.com/Z7oevVK.png">](https://i.imgur.com/Z7oevVK.png)
+
 
 *fpc menu 23*
 
-*58 menus*
+|VOB            |Pgc    |Tt-Ch |Usage|
+|:--------------|:------|:-----|:----|
+|`00m_002`      |1      |      |Jump logic to random Title screen|
+|`00m_039`      |2      |      |HIRAKEMI International Group Inc splash<br>init globals to 0<br>Jump logic random Princess Soft splash|
+|`00m_003`      |3      |      |BG: Outside transition to Room (usage unknown)|
+|               |4      |      |Jump logic to Common Route: 1/8 (Title 21)|
+|               |5      |      |Jump logic to Common Route: 2/8 (Title 22)|
+|               |6      |      |Jump logic to Common Route: 3/8 (Title 23)|
+|               |7      |      |Jump logic to Common Route: 4/8 (Title 24)|
+|               |8      |      |Jump logic to Common Route: 5/8 (Title 25)|
+|               |9      |      |Jump logic to Common Route: 6/8 (Title 26)|
+|               |10     |      |Jump logic to Common Route: 7/8 (Title 27)|
+|               |11     |      |Jump logic to Common Route: 8/8 (Title 28)|
+|               |12     |      |Jump logic to Heroine Route: Kaho (Title 29)|
+|               |13     |      |Jump logic to Heroine Route: Ai (Title 30)|
+|               |14     |      |Jump logic to Heroine Route: Mana (Title 31)|
+|               |15     |      |Jump logic to Heroine Route: Tomomi (Title 32)|
+|               |16     |      |Jump logic to Heroine Route: Lee Jane (Title 33)|
+|               |17     |      |Jump logic to Password View (Title 11)|
+|               |18     |      |DEBUG?: Jump logic to story title (`g6` + 20, 21-33)|
+|               |19     |      |Jump logic to story from Password Input|
+|`00m_001`      |20     |      |Invalid Password screen (usage unknown)|
+|`00m_004`      |21     |      |OP video|
+|`00m_005`      |22     |      |Game Pause Menu|
+|`00m_006`      |23     |      |DVD Warning splash|
+|`00m_007`      |24     |      |Title screen: Kaho|
+|`00m_008`      |25     |      |Title screen: Mana|
+|`00m_009`      |26     |      |Title screen: Lee Jane|
+|`00m_010`      |27     |      |Title screen: Tomomi|
+|`00m_011`      |28     |      |Title screen: Ai|
+|`00m_012`      |29     |      |Princess Soft splash: Kaho voice|
+|`00m_013`      |30     |      |Princess Soft splash: Ai voice|
+|`00m_014`      |31     |      |Princess Soft splash: Mana voice|
+|`00m_015`      |32     |      |Princess Soft splash: Tomomi voice|
+|`00m_016`      |33     |      |Princess Soft splash: Lee Jane voice|
+|`00m_017`      |34     |      |Title Fade to Extra: Ai (no voice)|
+|`00m_018`      |35     |      |Title Fade to Extra: Kaho (no voice)|
+|`00m_019`      |36     |      |Title Fade to Extra: Mana (no voice)|
+|`00m_020`      |37     |      |Title Fade to Extra: Lee Jane (no voice)|
+|`00m_021`      |38     |      |Title Fade to Extra: Tomomi (no voice)|
+|`00m_022`      |39     |      |Title Fade to Configure: Ai|
+|`00m_023`      |40     |      |Title Fade to Configure: Kaho|
+|`00m_024`      |41     |      |Title Fade to Configure: Mana|
+|`00m_025`      |42     |      |Title Fade to Configure: Lee Jane|
+|`00m_026`      |43     |      |Title Fade to Configure: Tomomi|
+|`00m_027`      |44     |      |Title Fade to Password: Ai|
+|`00m_028`      |45     |      |Title Fade to Password: Lee Jane|
+|`00m_029`      |46     |      |Title Fade to Password: Kaho|
+|`00m_030`      |47     |      |Title Fade to Password: Mana|
+|`00m_031`      |48     |      |Title Fade to Password: Tomomi|
+|`00m_032`      |49     |      |Title Fade to Start: Ai|
+|`00m_033`      |50     |      |Title Fade to Start: Kaho|
+|`00m_034`      |51     |      |Title Fade to Start: Mana|
+|`00m_035`      |52     |      |Title Fade to Start: Lee Jane|
+|`00m_036`      |53     |      |Title Fade to Start: Tomomi|
+|`00m_037`      |54     |      |Demo Japanese gameplay (danger music)|
+|`00m_038`      |55     |      |Demo Character pans (title music)|
+|               |56     |      |Jump logic to random Demo (pgc 54 or 55)|
+|               |57     |      |Jump logic to Pause Configure (Title 53)|
+|`00m_040`      |58     |      |DIGITURBO splash<br>Jump logic to random Demo <!--from Princess Soft splash-->|
+
 
 ***
 ### Titleset 1/18
 *Story: Password Input (Titles 1-10)*
 
-> [<img width="180" title="vob_01t_001.vob" src="https://i.imgur.com/nj17mtN.png">](https://i.imgur.com/nj17mtN.png) [<img width="180" title="vob_01t_210.vob" src="https://i.imgur.com/GwXmiAn.png">](https://i.imgur.com/GwXmiAn.png)
+> [<img width="180" title="vob_01t_001.vob" src="https://i.imgur.com/nj17mtN.png">](https://i.imgur.com/nj17mtN.png)
+> [<img width="180" title="vob_01t_210.vob" src="https://i.imgur.com/GwXmiAn.png">](https://i.imgur.com/GwXmiAn.png)
 
 |VOB            |Pgc    |Tt-Ch |Usage|
 |:--------------|:------|:-----|:----|
@@ -106,7 +181,7 @@ A breakdown of every vmgm/titleset PGC entry.
 |`03t_028`      |19  |21  |21-30   |Story  13/?|
 |`03t_029`      |20  |21  |21-31   |Story  14/?|
 |`03t_030`      |21  |22  |21-32   |Story  15/?|
-|`03t_031`,`032`|22  |23  |21-33,34|Story  16/?|
+|`03t_031`,`032`|22  |23  |21-33,34|Story  16/?|Play into OP animation (`032`/ch34)|
 |`03t_033`      |23  |24  |21-35   |Story  17/?|
 |`03t_034`      |24  |25  |21-36   |Story  18/?|
 |`03t_006`      |25  |    |21-7    |Choice  6/16 <!--"Pick it up", "Ignore it"-->|
