@@ -155,10 +155,12 @@ A breakdown of every vmgm/titleset PGC entry.
 
 *Common Route: 1/8 (Title 21)*
 
+|VOB            |Pgc |Tt-Ch   |Usage|
+|:--------------|:---|:-------|:----|
+|`03m_001`      |root|21-root |Pause Menu (Title 21)|
+
 |VOB            |Pgc |Next|Tt-Ch   |Usage|
 |:--------------|:---|:---|:-------|:----|
-|`03m_001`      |root|    |21-root |Pause Menu (Title 21)|
-| | | | | |
 |`03t_015`      |1   |    |21-1    |BRANCH logic 1/3|
 |`03t_016`      |2   |3   |21-18   |Story   1/?|
 |`03t_001`      |3   |    |21-2    |Choice  1/16 <!--"Wait", "Go ahead"-->|
@@ -294,48 +296,96 @@ A breakdown of every vmgm/titleset PGC entry.
 ***
 ### Titleset 16/18
 
-*Extras: Gallery & Password Input (Titles 34-51)*
+*Extras: Password Input & Gallery (Titles 34-51)*
 
 *Unused Password Input letter displays hold the Story Password Input background (sky) instead of the EXTRA Password Input Background.*
 
-|VOB            |Pgc  |Tt-Ch  |Usage|
-|:--------------|:----|:------|:----|
-|`16t_209`      |1    |34-1   |Password Input: open logic?|
-|`16t_209`      |2    |35-1   |Password Input: letter[1] logic|
-|`16t_026`~`001`|3~28 |35-2~27|Password Input: letter[1] `[Z-A]-------` *(unused)*|
-|`16t_300`      |29   |35-28  |Password Input: letter[1] `A-------`|
-|`16t_301`      |30   |35-29  |Password Input: letter[1] `B-------`|
-|`16t_302`      |31   |35-30  |Password Input: letter[1] `C-------`|
-|`16t_303`      |32   |35-31  |Password Input: letter[1] `I-------`|
-|`16t_304`      |33   |35-32  |Password Input: letter[1] `J-------`|
-|`16t_305`      |34   |35-33  |Password Input: letter[1] `K-------`|
-|`16t_306`      |35   |35-34  |Password Input: letter[1] `L-------`|
-|`16t_307`      |36   |35-35  |Password Input: letter[1] `Q-------`|
-|`16t_308`      |37   |35-36  |Password Input: letter[1] `R-------`|
-|`16t_309`      |38   |35-37  |Password Input: letter[1] `T-------`|
-|`16t_310`      |39   |35-38  |Password Input: letter[1] `S-------`|
-|`16t_311`      |40   |35-39  |Password Input: letter[1] `D-------`|
-|`16t_312`      |41   |35-40  |Password Input: letter[1] `E-------`|
-|`16t_313`      |42   |35-41  |Password Input: letter[1] `F-------`|
-|`16t_314`      |43   |35-42  |Password Input: letter[1] `G-------`|
-|`16t_315`      |44   |35-43  |Password Input: letter[1] `H-------`|
-|`16t_316`      |45   |35-44  |Password Input: letter[1] `U-------`|
-|`16t_317`      |46   |35-45  |Password Input: letter[1] `V-------`|
-|`16t_318`      |47   |35-46  |Password Input: letter[1] `X-------`|
-|`16t_319`      |48   |35-47  |Password Input: letter[1] `Z-------`|
-|`16t_320`      |49   |35-48  |Password Input: letter[1] `Y-------`|
-|`16t_321`      |50   |35-49  |Password Input: letter[1] `M-------`|
-|`16t_322`      |51   |35-50  |Password Input: letter[1] `N-------`|
-|`16t_323`      |52   |35-51  |Password Input: letter[1] `O-------`|
-|`16t_324`      |53   |35-52  |Password Input: letter[1] `P-------`|
-|`16t_507`      |54   |35-53  |Password Input: letter[1] `W-------`|
-|`16t_209`      |55   |36-1   |Password Input: letter[2] logic|
-|`16t_052`~`027`|56~81|36-2~27|Password Input: letter[2] `-[Z-A]------` *(unused)*|
-|`16t_325`      |82   |36-28  |Password Input: letter[2] `-A------`|
-|`16t_326`      |83   |36-29  |Password Input: letter[2] `-B------`|
-|`16t_327`      |84   |36-30  |Password Input: letter[2] `-C------`|
-|`16t_328`      |83   |36-31  |Password Input: letter[2] `-D------`|
-|...|...|...|...|
+> [<img width="180" title="vob_16t_300.vob" src="https://i.imgur.com/4UmodOX.png">](https://i.imgur.com/4UmodOX.png)
+
+|VOB            |Pgc    |Tt-Ch   |Usage|
+|:--------------|:------|:-------|:----|
+|`16t_209`      |1      |34-1    |Password Input: open logic?|
+|`16t_209`      |2      |35-1    |Password Input: letter[1] logic|
+|`16t_026`~`001`|3~28   |35-2~27 |Password Input: letter[1] `[Z-A]-------` *(unused)*|
+|`16t_300`~`302`|29~31  |35-28~30|Password Input: letter[1] `[A-C]-------`|
+|`16t_303`~`306`|32~35  |35-31~34|Password Input: letter[1] `[I-L]-------`|
+|`16t_307`~`308`|36     |35-35~36|Password Input: letter[1] `[Q-R]-------`|
+|`16t_309`      |38     |35-37   |Password Input: letter[1] `T-------`|
+|`16t_310`      |39     |35-38   |Password Input: letter[1] `S-------`|
+|`16t_311`~`315`|40~44  |35-39~43|Password Input: letter[1] `[D-H]-------`|
+|`16t_316`      |45     |35-44   |Password Input: letter[1] `[U-V]-------`|
+|`16t_318`      |47     |35-46   |Password Input: letter[1] `X-------`|
+|`16t_319`      |48     |35-47   |Password Input: letter[1] `Z-------`|
+|`16t_320`      |49     |35-48   |Password Input: letter[1] `Y-------`|
+|`16t_321`~`324`|50~53  |35-49~52|Password Input: letter[1] `[M-P]-------`|
+|`16t_507`      |54     |35-53   |Password Input: letter[1] `W-------`|
+|`16t_209`      |55     |36-1    |Password Input: letter[2] logic|
+|`16t_052`~`027`|56~81  |36-2~27 |Password Input: letter[2] `-[Z-A]------` *(unused)*|
+|`16t_325`~`350`|82~107 |36-28~53|Password Input: letter[2] `-[A-Z]------`|
+|`16t_209`      |108    |37-1    |Password Input: letter[3] logic|
+|`16t_078`~`053`|109~134|37-2~27 |Password Input: letter[3] `--[Z-A]-----` *(unused)*|
+|`16t_351`~`376`|135~160|37-28~53|Password Input: letter[3] `--[A-Z]-----`|
+|`16t_209`      |161    |38-1    |Password Input: letter[4] logic|
+|`16t_104`~`079`|162~187|38-2~27 |Password Input: letter[4] `---[Z-A]----` *(unused)*|
+|`16t_377`~`402`|188~213|38-28~53|Password Input: letter[4] `---[A-Z]----`|
+|`16t_209`      |214    |39-1    |Password Input: letter[5] logic|
+|`16t_130`~`105`|215~240|39-2~27 |Password Input: letter[5] `----[Z-A]---` *(unused)*|
+|`16t_403`~`428`|241~266|39-28~53|Password Input: letter[5] `----[A-Z]---`|
+|`16t_209`      |267    |40-1    |Password Input: letter[6] logic|
+|`16t_156`~`131`|268~293|40-2~27 |Password Input: letter[6] `-----[Z-A]--` *(unused)*|
+|`16t_429`~`454`|294~319|40-28~53|Password Input: letter[6] `-----[A-Z]--`|
+|`16t_209`      |320    |41-1    |Password Input: letter[7] logic|
+|`16t_182`~`157`|321~346|41-2~27 |Password Input: letter[7] `------[Z-A]-` *(unused)*|
+|`16t_455`~`480`|347~372|41-28~53|Password Input: letter[7] `------[A-Z]-`|
+|`16t_209`      |373    |42-1    |Password Input: letter[8] logic|
+|`16t_208`~`183`|374~399|42-2~27 |Password Input: letter[8] `-------[Z-A]` *(unused)*|
+|`16t_481`~`500`|400~419|42-28~47|Password Input: letter[8] `-------[A-T]`|
+|`16t_501`~`505`|420~424|42-48~52|Password Input: letter[8] `-------[V-Z]`|
+|`16t_506`      |425    |42-53   |Password Input: letter[8] `-------U`|
+
+
+> [<img width="144" title="vob_16t_211.vob" src="https://i.imgur.com/ceUejDc.png">](https://i.imgur.com/ceUejDc.png)
+> [<img width="144" title="vob_16t_212.vob" src="https://i.imgur.com/PpenmXw.png">](https://i.imgur.com/PpenmXw.png)
+> [<img width="144" title="vob_16t_213.vob" src="https://i.imgur.com/d6VZ3dG.png">](https://i.imgur.com/d6VZ3dG.png)
+> [<img width="144" title="vob_16t_214.vob" src="https://i.imgur.com/M1hdhK6.png">](https://i.imgur.com/M1hdhK6.png)
+> [<img width="144" title="vob_16t_215.vob" src="https://i.imgur.com/oJuRNec.png">](https://i.imgur.com/oJuRNec.png)
+> 
+> [<img width="144" title="vob_16t_513.vob" src="https://i.imgur.com/N33qZpS.png">](https://i.imgur.com/N33qZpS.png)
+
+|VOB            |Pgc    |Tt-Ch   |Usage|
+|:--------------|:------|:-------|:----|
+|`16t_209`      |426    |43-1    |Password Input: handle logic?|
+|               |427~429|        |
+|`16t_209`      |430    |43-2    |
+|               |431~439|        |
+|`16t_210`      |440    |43-3    |
+|`16t_209`      |441    |43-4    |
+|`16t_211`      |442    |44-1    |CG Gallery: Ai open logic?|
+|               |443~444|        |
+|`16t_239`~`258`|445~464|44-2~21 |CG Gallery: Ai images|
+|`16t_212`      |465    |45-1    |CG Gallery: Mana open logic?|
+|               |466~467|        |
+|`16t_280`~`299`|468~487|45-2~21 |CG Gallery: Mana images|
+|`16t_213`      |488    |46-1    |CG Gallery: Tomomi open logic?|
+|               |489~490|        |
+|`16t_270`~`279`|491~500|46-2~11 |CG Gallery: Tomomi images|
+|`16t_214`      |501    |47-1    |CG Gallery: Lee Jane open logic?|
+|               |502~503|        |
+|`16t_259`~`269`|504~514|47-2~12 |CG Gallery: Lee Jane images|
+|`16t_215`      |515    |48-1    |CG Gallery: Kaho open logic?|
+|`16t_216`~`237`|516~537|48-2~23 |CG Gallery: Kaho images (1-22)|
+|               |538~539|        |
+|`16t_238`      |540    |48-24   |CG Gallery: Kaho images (23)|
+|`16t_209`      |541    |49-1    |
+|`16t_508`      |542    |49-2    |
+|`16t_509`      |543    |49-3    |
+|`16t_510`      |544    |49-4    |
+|`16t_511`      |545    |49-5    |
+|`16t_512`      |546    |49-6    |
+|`16t_513`      |547    |50-1    |BGM MODES: gallery|
+|`16t_514`~`545`|548~579|50-2~33 |BGM MODES: gallery|
+|               |580~581|        |
+|`16t_209`      |582    |51-1    |
 
 
 ***
