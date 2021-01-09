@@ -4,6 +4,8 @@
 
 A breakdown of every vmgm/titleset PGC entry.
 
+> **NOTE:** Text colors in images have been determined by hand. The real colors are not being used. Some have yet to be adjusted to match.
+
 ### VMGM
 
 > [<img width="144" title="vob_00m_006.vob @ 00:02.00" src="https://i.imgur.com/rcTOsWI.png">](https://i.imgur.com/rcTOsWI.png)
@@ -89,8 +91,8 @@ A breakdown of every vmgm/titleset PGC entry.
 ### Titleset 1/18
 *Story: Password Input (Titles 1-10)*
 
-> [<img width="180" title="vob_01t_001.vob" src="https://i.imgur.com/nj17mtN.png">](https://i.imgur.com/nj17mtN.png)
-> [<img width="180" title="vob_01t_210.vob" src="https://i.imgur.com/GwXmiAn.png">](https://i.imgur.com/GwXmiAn.png)
+> [<img width="180" title="vob_01t_001.vob" src="https://i.imgur.com/dMqNT6f.png">](https://i.imgur.com/dMqNT6f.png)
+> [<img width="180" title="vob_01t_210.vob" src="https://i.imgur.com/qYn833b.png">](https://i.imgur.com/qYn833b.png)
 
 |VOB            |Pgc    |Tt-Ch |Usage|
 |:--------------|:------|:-----|:----|
@@ -126,7 +128,7 @@ A breakdown of every vmgm/titleset PGC entry.
 
 *Story: Password View (Titles 11-20)*
 
-> [<img width="180" title="vob_02t_001.vob" src="https://i.imgur.com/JB3F4X3.png">](https://i.imgur.com/JB3F4X3.png)
+> [<img width="180" title="vob_02t_001.vob" src="https://i.imgur.com/Pu6KNCR.png">](https://i.imgur.com/Pu6KNCR.png)
 
 |VOB            |Pgc    |Tt-Ch  |Usage|
 |:--------------|:------|:------|:----|
@@ -300,7 +302,7 @@ A breakdown of every vmgm/titleset PGC entry.
 
 *Unused Password Input letter displays hold the Story Password Input background (sky) instead of the EXTRA Password Input Background.*
 
-> [<img width="180" title="vob_16t_300.vob" src="https://i.imgur.com/4UmodOX.png">](https://i.imgur.com/4UmodOX.png)
+> [<img width="180" title="vob_16t_300.vob" src="https://i.imgur.com/kXruHq8.png">](https://i.imgur.com/kXruHq8.png)
 
 |VOB            |Pgc    |Tt-Ch   |Usage|
 |:--------------|:------|:-------|:----|
@@ -350,7 +352,7 @@ A breakdown of every vmgm/titleset PGC entry.
 > [<img width="144" title="vob_16t_214.vob" src="https://i.imgur.com/M1hdhK6.png">](https://i.imgur.com/M1hdhK6.png)
 > [<img width="144" title="vob_16t_215.vob" src="https://i.imgur.com/oJuRNec.png">](https://i.imgur.com/oJuRNec.png)
 > 
-> [<img width="144" title="vob_16t_513.vob" src="https://i.imgur.com/N33qZpS.png">](https://i.imgur.com/N33qZpS.png)
+> [<img width="144" title="vob_16t_513.vob" src="https://i.imgur.com/6kR6FZw.png">](https://i.imgur.com/6kR6FZw.png)
 
 |VOB            |Pgc    |Tt-Ch   |Usage|
 |:--------------|:------|:-------|:----|
