@@ -6,26 +6,19 @@ A breakdown of every vmgm/titleset PGC entry.
 
 ### VMGM
 
-> [<img width="120" title="vob_00m_006.vob @ 00:02.00" src="https://i.imgur.com/rcTOsWI.png">](https://i.imgur.com/rcTOsWI.png)
-> [<img width="120" title="vob_00m_006.vob @ 00:06.00" src="https://i.imgur.com/mK6Spky.png">](https://i.imgur.com/mK6Spky.png)
-> [<img width="120" title="vob_00m_039.vob @ 00:02.00" src="https://i.imgur.com/HjdBIuW.png">](https://i.imgur.com/HjdBIuW.png)
-> [<img width="120" title="vob_00m_012.vob @ 00:02.00" src="https://i.imgur.com/WOjot5g.png">](https://i.imgur.com/WOjot5g.png)
-> [<img width="120" title="vob_00m_040.vob @ 00:02.00" src="https://i.imgur.com/LAwkM7I.png">](https://i.imgur.com/LAwkM7I.png)
-
 > [<img width="144" title="vob_00m_006.vob @ 00:02.00" src="https://i.imgur.com/rcTOsWI.png">](https://i.imgur.com/rcTOsWI.png)
 > [<img width="144" title="vob_00m_006.vob @ 00:06.00" src="https://i.imgur.com/mK6Spky.png">](https://i.imgur.com/mK6Spky.png)
 > [<img width="144" title="vob_00m_039.vob @ 00:02.00" src="https://i.imgur.com/HjdBIuW.png">](https://i.imgur.com/HjdBIuW.png)
 > [<img width="144" title="vob_00m_012.vob @ 00:02.00" src="https://i.imgur.com/WOjot5g.png">](https://i.imgur.com/WOjot5g.png)
 > [<img width="144" title="vob_00m_040.vob @ 00:02.00" src="https://i.imgur.com/LAwkM7I.png">](https://i.imgur.com/LAwkM7I.png)
-
-
-> [<img width="180" title="vob_00m_007.vob" src="https://i.imgur.com/ezq0JxU.png">](https://i.imgur.com/ezq0JxU.png)
-> [<img width="180" title="vob_00m_008.vob" src="https://i.imgur.com/UeKnxDX.png">](https://i.imgur.com/UeKnxDX.png)
-> [<img width="180" title="vob_00m_009.vob" src="https://i.imgur.com/cemp57K.png">](https://i.imgur.com/cemp57K.png)
-> [<img width="180" title="vob_00m_010.vob" src="https://i.imgur.com/PPPqV9X.png">](https://i.imgur.com/PPPqV9X.png)
-> [<img width="180" title="vob_00m_011.vob" src="https://i.imgur.com/whyxCEX.png">](https://i.imgur.com/whyxCEX.png)
 > 
-> [<img width="180" title="vob_00m_005.vob" src="https://i.imgur.com/Z7oevVK.png">](https://i.imgur.com/Z7oevVK.png)
+> [<img width="144" title="vob_00m_007.vob" src="https://i.imgur.com/ezq0JxU.png">](https://i.imgur.com/ezq0JxU.png)
+> [<img width="144" title="vob_00m_008.vob" src="https://i.imgur.com/UeKnxDX.png">](https://i.imgur.com/UeKnxDX.png)
+> [<img width="144" title="vob_00m_009.vob" src="https://i.imgur.com/cemp57K.png">](https://i.imgur.com/cemp57K.png)
+> [<img width="144" title="vob_00m_010.vob" src="https://i.imgur.com/PPPqV9X.png">](https://i.imgur.com/PPPqV9X.png)
+> [<img width="144" title="vob_00m_011.vob" src="https://i.imgur.com/whyxCEX.png">](https://i.imgur.com/whyxCEX.png)
+> 
+> [<img width="144" title="vob_00m_005.vob" src="https://i.imgur.com/Z7oevVK.png">](https://i.imgur.com/Z7oevVK.png)
 
 
 *fpc menu 23*
