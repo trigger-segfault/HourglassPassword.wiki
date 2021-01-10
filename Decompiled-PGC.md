@@ -60,3 +60,5 @@ A global variable is the size of a 16-bit integer.
 * [DVD-Video Information (stnsoft)](http://stnsoft.com/DVD/index.html)
 * [DVD-Video Information (SourceForge)](http://dvd.sourceforge.net/dvdinfo/index.html)
 * [DVD Standard (Dave Marshall)](https://users.cs.cf.ac.uk/Dave.Marshall/Multimedia/node130.html)
+* [DVDSubEdit (tool)](https://www.videohelp.com/software/DVDSubEdit)
+* [SubRip (tool)](https://www.videohelp.com/software/Subrip)
