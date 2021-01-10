@@ -4,10 +4,11 @@
 
 ## Video
 
-|Detail      |Value|
-|:-----------|:----|
-|Aspect Ratio|3:2  |
-|Dimensions  |720&times;480|
+|Detail        |Value|
+|:-------------|:----|
+|Aspect Ratio  |3:2  |
+|Dimensions    |720&times;480|
+|FPS (gameplay)|1 fps|
 
 
 ## Audio
@@ -33,11 +34,12 @@
 |Detail      |Value|
 |:-----------|:----|
 |Heroines    |5    |
-|Bad Ends    |     |
+|Bad Ends    |12   |
 |Choices     |     |
 |Flags       |     |
-|BGMs        |     |
-|CGs         |     |
+|BGMs        |32   |
+|CGs (total) |84   |
+|CGs (unique)|72   |
 
 
 ## Player Support
