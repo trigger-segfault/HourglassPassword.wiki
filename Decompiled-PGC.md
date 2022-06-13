@@ -24,8 +24,8 @@ A global variable is the size of a 16-bit integer.
 |`g9`|**Password Input:** Digit <sup>(0-25)</sup>|
 |`g10`|Password Input: Garbage Flags <sup>(0-255)</sup>|
 |`g11`|*(unused)*|
-|`g12`|Password Bytes 4-7|
-|`g13`|Password Bytes 0-3|
+|`g12`|Password Letters 4-7|
+|`g13`|Password Letters 0-3|
 |`g14`|**Story:** Flags|
 |`g15`|**Story:** Scene ID|
 
