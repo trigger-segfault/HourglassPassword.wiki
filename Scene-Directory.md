@@ -8,7 +8,7 @@ Title-Chapters cells containing a Scene ID, are valid password Scene IDs that ju
 
 **A/\\** Identifies a branching Scene ID. This Scene ID will automatically jump to another Scene ID, based on your input flags. This is likely used internally during gameplay to handle flag conditions.
 
-If you notice that a Title-Chapter is skipped and not present in the list, it's likely because an earlier Title-Chapter contains this Chapter two. When this happens, both Title-Chapters share the same Scene ID. So far up to 3 Chapters have been observed in a single Scene ID. **TODO:** List all of these Scenes.
+If you notice that a Title-Chapter is skipped and not present in the list, it's likely because an earlier Title-Chapter contains this Chapter too. When this happens, both Title-Chapters share the same Scene ID. So far up to 3 Chapters have been observed in a single Scene ID. **TODO:** List all of these Scenes.
 
 #### Range
 
